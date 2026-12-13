@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-11-19T17:26:30",
+  "status": "VERIFIED",
+  "dataset": {
+    "path": "data\\train_test_network(in).csv",
+    "sha256": "5d1cd89966e62d0ddf5673e849b916d5e5ddb85af4135d8218602b005ac554c8",
+    "rows": 211043,
+    "normal": 50000,
+    "attack": 161043
+  },
+  "split_check": {
+    "max_relative_mean_diff": 0.0,
+    "max_scale_ratio_diff": 0.0
+  },
+  "model": {
+    "dir": "System Code\\model",
+    "threshold": -0.12579065383829247,
+    "feature_scaler_sha256": "15e236b85f43ba02e10e167e8e1785851a0381ffd3c6a3279f9fc875ef5b2e69",
+    "generator_sha256": "e5ff1a3c72caf57d4f2e502473d09b5ea99850e0f0d19b3eb383e21adca11b49"
+  },
+  "decision_rule": "anomaly if -IsolationForest.decision_function(error_scaler(MSE)) > threshold (model decision, no live calibration gate)",
+  "splits": {
+    "val": "20% of normal held out + 10% of attacks; the threshold was CHOSEN on this split",
+    "test": "20% of normal held out + 90% of attacks; never used for any choice"
+  },
+  "results": {
+    "val": {
+      "n": 26104,
+      "n_normal": 10000,
+      "n_anomaly": 16104,
+      "confusion_matrix": {
+        "tn": 9483,
+        "fp": 517,
+        "fn": 587,
+        "tp": 15517
+      },
+      "accuracy": 0.9577076310144039,
+      "precision": 0.9677560184607709,
+      "recall": 0.9635494287133631,
+      "f1": 0.9656481423859605,
+      "roc_auc": 0.9812280489319424,
+      "fpr": 0.0517,
+      "fnr": 0.03645057128663686,
+      "dr_score_roc_auc": 0.974737971932439,
+      "per_type": {
+        "backdoor": {
+          "n": 2054,
+          "flagged_rate": 0.9990262901655307,
+          "median_score": 0.04890444876146083
+        },
+        "ddos": {
+          "n": 2006,
+          "flagged_rate": 0.8255234297108675,
+          "median_score": 0.06074681625720302
+        },
+        "dos": {
+          "n": 1962,
+          "flagged_rate": 0.9230377166156982,
+          "median_score": 0.06477014612166865
+        },
+        "injection": {
+          "n": 1936,
+          "flagged_rate": 0.9963842975206612,
+          "median_score": 0.00936082762681667
+        },
+        "mitm": {
+          "n": 87,
+          "flagged_rate": 0.7816091954022989,
+          "median_score": -0.030317467583655056
+        },
+        "normal": {
+          "n": 10000,
+          "flagged_rate": 0.0517,
+          "median_score": -0.3254574570441779
+        },
+        "password": {
+          "n": 2010,
+          "flagged_rate": 0.9935323383084577,
+          "median_score": 0.0268288291937131
+        },
+        "ransomware": {
+          "n": 1991,
+          "flagged_rate": 0.9924660974384731,
+          "median_score": 0.06828806022118761
+        },
+        "scanning": {
+          "n": 2031,
+          "flagged_rate": 0.999015263417036,
+          "median_score": 0.05281434219029213
+        },
+        "xss": {
+          "n": 2027,
+          "flagged_rate": 0.9861864824864331,
+          "median_score": 0.05178347284880258
+        }
+      }
+    },
+    "test": {
+      "n": 154939,
+      "n_normal": 10000,
+      "n_anomaly": 144939,
+      "confusion_matrix": {
+        "tn": 9455,
+        "fp": 545,
+        "fn": 5366,
+        "tp": 139573
+      },
+      "accuracy": 0.9618495020621018,
+      "precision": 0.9961104212164034,
+      "recall": 0.9629775284774974,
+      "f1": 0.9792637963635343,
+      "roc_auc": 0.9792004363904815,
+      "fpr": 0.0545,
+      "fnr": 0.03702247152250257,
+      "dr_score_roc_auc": 0.9725652177812735,
+      "per_type": {
+        "backdoor": {
+          "n": 17946,
+          "flagged_rate": 0.9995542182101861,
+          "median_score": 0.04910973178056488
+        },
+        "ddos": {
+          "n": 17994,
+          "flagged_rate": 0.8264421473824608,
+          "median_score": 0.05824935150697863
+        },
+        "dos": {
+          "n": 18038,
+          "flagged_rate": 0.9217208116199135,
+          "median_score": 0.06471776063197743
+        },
+        "injection": {
+          "n": 18064,
+          "flagged_rate": 0.995682019486271,
+          "median_score": 0.00824301569915098
+        },
+        "mitm": {
+          "n": 956,
+          "flagged_rate": 0.7175732217573222,
+          "median_score": -0.04385779132977663
+        },
+        "normal": {
+          "n": 10000,
+          "flagged_rate": 0.0545,
+          "median_score": -0.3252785362038056
+        },
+        "password": {
+          "n": 17990,
+          "flagged_rate": 0.9940522512506949,
+          "median_score": 0.026679383748250962
+        },
+        "ransomware": {
+          "n": 18009,
+          "flagged_rate": 0.9945582764173468,
+          "median_score": 0.06786717190533131
+        },
+        "scanning": {
+          "n": 17969,
+          "flagged_rate": 0.9972730814179976,
+          "median_score": 0.05281434219029213
+        },
+        "xss": {
+          "n": 17973,
+          "flagged_rate": 0.9877037778890558,
+          "median_score": 0.05240182705285068
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,663 @@
+{
+ "backdoor": {
+  "rows": 20000,
+  "label": 1,
+  "proto": {
+   "tcp": 1.0,
+   "udp": 0.001
+  },
+  "conn_state": {
+   "REJ": 0.991,
+   "RSTR": 0.006,
+   "SF": 0.002,
+   "S1": 0.001,
+   "RSTO": 0.0
+  },
+  "service": {
+   "-": 0.993,
+   "smb": 0.005,
+   "smb;gssapi": 0.001,
+   "dce_rpc": 0.0
+  },
+  "top_dst_ports": {
+   "8080": 0.512,
+   "80": 0.481,
+   "445": 0.006,
+   "123": 0.001,
+   "135": 0.0,
+   "4444": 0.0
+  },
+  "distinct_dst_ports": 7,
+  "distinct_src_ips": 3,
+  "distinct_dst_ips": 5,
+  "duration_s": {
+   "p10": 7.2e-05,
+   "median": 0.000131,
+   "p90": 0.000311
+  },
+  "src_pkts": {
+   "p10": 1.0,
+   "median": 1.0,
+   "p90": 1.0
+  },
+  "dst_pkts": {
+   "p10": 1.0,
+   "median": 1.0,
+   "p90": 1.0
+  },
+  "src_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "dst_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "share_single_packet": 0.0,
+  "share_lt_8_packets": 0.992,
+  "share_no_reply": 0.0,
+  "test_rows": 17946,
+  "test_flagged_rate": 0.9996,
+  "test_flagged_by_proto": {
+   "tcp": 1.0,
+   "udp": 0.0
+  }
+ },
+ "ddos": {
+  "rows": 20000,
+  "label": 1,
+  "proto": {
+   "tcp": 0.737,
+   "udp": 0.264
+  },
+  "conn_state": {
+   "S1": 0.5,
+   "SF": 0.283,
+   "S3": 0.173,
+   "S0": 0.019,
+   "SHR": 0.016
+  },
+  "service": {
+   "-": 0.674,
+   "dns": 0.264,
+   "http": 0.049,
+   "ssl": 0.013
+  },
+  "top_dst_ports": {
+   "80": 0.418,
+   "443": 0.317,
+   "53": 0.264,
+   "8080": 0.001,
+   "1": 0.001
+  },
+  "distinct_dst_ports": 5,
+  "distinct_src_ips": 4,
+  "distinct_dst_ips": 13,
+  "duration_s": {
+   "p10": 5e-06,
+   "median": 0.0017620000000000001,
+   "p90": 60.749843399999996
+  },
+  "src_pkts": {
+   "p10": 1.0,
+   "median": 2.0,
+   "p90": 3.0
+  },
+  "dst_pkts": {
+   "p10": 1.0,
+   "median": 1.0,
+   "p90": 2.0
+  },
+  "src_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 58.0
+  },
+  "dst_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 58.0
+  },
+  "share_single_packet": 0.025,
+  "share_lt_8_packets": 0.923,
+  "share_no_reply": 0.022,
+  "test_rows": 17994,
+  "test_flagged_rate": 0.8264,
+  "test_flagged_by_proto": {
+   "tcp": 1.0,
+   "udp": 0.342
+  }
+ },
+ "dos": {
+  "rows": 20000,
+  "label": 1,
+  "proto": {
+   "tcp": 0.926,
+   "udp": 0.074
+  },
+  "conn_state": {
+   "REJ": 0.827,
+   "SF": 0.079,
+   "RSTO": 0.049,
+   "S0": 0.044,
+   "SHR": 0.001
+  },
+  "service": {
+   "-": 0.92,
+   "dns": 0.074,
+   "ssl": 0.005,
+   "http": 0.002
+  },
+  "top_dst_ports": {
+   "53": 0.083,
+   "80": 0.019,
+   "22": 0.016,
+   "16": 0.015,
+   "21": 0.015,
+   "20": 0.014
+  },
+  "distinct_dst_ports": 90,
+  "distinct_src_ips": 4,
+  "distinct_dst_ips": 80,
+  "duration_s": {
+   "p10": 6e-06,
+   "median": 0.000151,
+   "p90": 0.016879000000000022
+  },
+  "src_pkts": {
+   "p10": 1.0,
+   "median": 1.0,
+   "p90": 4.0
+  },
+  "dst_pkts": {
+   "p10": 1.0,
+   "median": 1.0,
+   "p90": 2.0
+  },
+  "src_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "dst_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "share_single_packet": 0.001,
+  "share_lt_8_packets": 0.901,
+  "share_no_reply": 0.044,
+  "test_rows": 18038,
+  "test_flagged_rate": 0.9217,
+  "test_flagged_by_proto": {
+   "tcp": 0.968,
+   "udp": 0.346
+  }
+ },
+ "injection": {
+  "rows": 20000,
+  "label": 1,
+  "proto": {
+   "tcp": 0.964,
+   "udp": 0.036
+  },
+  "conn_state": {
+   "SF": 0.908,
+   "S2": 0.027,
+   "S3": 0.025,
+   "S1": 0.02,
+   "SH": 0.009
+  },
+  "service": {
+   "http": 0.846,
+   "-": 0.119,
+   "dns": 0.035,
+   "ssl": 0.0
+  },
+  "top_dst_ports": {
+   "80": 0.963,
+   "53": 0.035,
+   "123": 0.001,
+   "443": 0.0,
+   "8610": 0.0,
+   "8612": 0.0
+  },
+  "distinct_dst_ports": 9,
+  "distinct_src_ips": 3,
+  "distinct_dst_ips": 17,
+  "duration_s": {
+   "p10": 0.0367154,
+   "median": 0.246889,
+   "p90": 1.4557010000000006
+  },
+  "src_pkts": {
+   "p10": 3.0,
+   "median": 5.0,
+   "p90": 6.0
+  },
+  "dst_pkts": {
+   "p10": 2.0,
+   "median": 6.0,
+   "p90": 12.0
+  },
+  "src_bytes": {
+   "p10": 80.0,
+   "median": 256.0,
+   "p90": 486.0
+  },
+  "dst_bytes": {
+   "p10": 90.0,
+   "median": 2153.0,
+   "p90": 12183.0
+  },
+  "share_single_packet": 0.004,
+  "share_lt_8_packets": 0.144,
+  "share_no_reply": 0.006,
+  "test_rows": 18064,
+  "test_flagged_rate": 0.9957,
+  "test_flagged_by_proto": {
+   "tcp": 1.0,
+   "udp": 0.88
+  }
+ },
+ "mitm": {
+  "rows": 1043,
+  "label": 1,
+  "proto": {
+   "udp": 0.546,
+   "tcp": 0.399,
+   "icmp": 0.056
+  },
+  "conn_state": {
+   "SF": 0.866,
+   "OTH": 0.057,
+   "RSTR": 0.032,
+   "RSTO": 0.021,
+   "S0": 0.01
+  },
+  "service": {
+   "dns": 0.529,
+   "ssl": 0.281,
+   "-": 0.148,
+   "http": 0.042
+  },
+  "top_dst_ports": {
+   "53": 0.529,
+   "443": 0.337,
+   "80": 0.061,
+   "0": 0.03,
+   "1": 0.017,
+   "123": 0.012
+  },
+  "distinct_dst_ports": 12,
+  "distinct_src_ips": 6,
+  "distinct_dst_ips": 121,
+  "duration_s": {
+   "p10": 0.0032012,
+   "median": 0.058909,
+   "p90": 130.03402840000012
+  },
+  "src_pkts": {
+   "p10": 2.0,
+   "median": 4.0,
+   "p90": 30.0
+  },
+  "dst_pkts": {
+   "p10": 1.0,
+   "median": 2.0,
+   "p90": 24.0
+  },
+  "src_bytes": {
+   "p10": 56.0,
+   "median": 94.0,
+   "p90": 2304.0
+  },
+  "dst_bytes": {
+   "p10": 34.40000000000005,
+   "median": 436.0,
+   "p90": 6155.800000000001
+  },
+  "share_single_packet": 0.007,
+  "share_lt_8_packets": 0.559,
+  "share_no_reply": 0.056,
+  "test_rows": 956,
+  "test_flagged_rate": 0.7176,
+  "test_flagged_by_proto": {
+   "icmp": 1.0,
+   "tcp": 1.0,
+   "udp": 0.487
+  }
+ },
+ "normal": {
+  "rows": 50000,
+  "label": 0,
+  "proto": {
+   "udp": 0.633,
+   "tcp": 0.364,
+   "icmp": 0.002
+  },
+  "conn_state": {
+   "S0": 0.627,
+   "OTH": 0.147,
+   "SF": 0.13,
+   "SHR": 0.092,
+   "RSTO": 0.002
+  },
+  "service": {
+   "dns": 0.584,
+   "-": 0.396,
+   "http": 0.015,
+   "ssl": 0.006
+  },
+  "top_dst_ports": {
+   "53": 0.485,
+   "5353": 0.07,
+   "51782": 0.067,
+   "10502": 0.067,
+   "5355": 0.033,
+   "15600": 0.028
+  },
+  "distinct_dst_ports": 1056,
+  "distinct_src_ips": 40,
+  "distinct_dst_ips": 558,
+  "duration_s": {
+   "p10": 0.0,
+   "median": 0.000402,
+   "p90": 0.35000769999999937
+  },
+  "src_pkts": {
+   "p10": 0.0,
+   "median": 2.0,
+   "p90": 120.0
+  },
+  "dst_pkts": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 2.0
+  },
+  "src_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 130.0
+  },
+  "dst_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 212.0
+  },
+  "share_single_packet": 0.255,
+  "share_lt_8_packets": 0.764,
+  "share_no_reply": 0.773,
+  "test_rows": 10000,
+  "test_flagged_rate": 0.0545,
+  "test_flagged_by_proto": {
+   "icmp": 1.0,
+   "tcp": 0.076,
+   "udp": 0.039
+  }
+ },
+ "password": {
+  "rows": 20000,
+  "label": 1,
+  "proto": {
+   "tcp": 0.991,
+   "udp": 0.009
+  },
+  "conn_state": {
+   "SF": 0.735,
+   "REJ": 0.228,
+   "RSTR": 0.022,
+   "S0": 0.014,
+   "S3": 0.0
+  },
+  "service": {
+   "http": 0.693,
+   "-": 0.242,
+   "ftp": 0.053,
+   "dns": 0.009,
+   "ssl": 0.003
+  },
+  "top_dst_ports": {
+   "80": 0.709,
+   "21": 0.279,
+   "53": 0.009,
+   "443": 0.003,
+   "123": 0.0
+  },
+  "distinct_dst_ports": 5,
+  "distinct_src_ips": 2,
+  "distinct_dst_ips": 32,
+  "duration_s": {
+   "p10": 1.9e-05,
+   "median": 0.0030035,
+   "p90": 0.036578200000000005
+  },
+  "src_pkts": {
+   "p10": 1.0,
+   "median": 5.0,
+   "p90": 6.0
+  },
+  "dst_pkts": {
+   "p10": 1.0,
+   "median": 5.0,
+   "p90": 7.0
+  },
+  "src_bytes": {
+   "p10": 0.0,
+   "median": 155.0,
+   "p90": 167.0
+  },
+  "dst_bytes": {
+   "p10": 0.0,
+   "median": 651.0,
+   "p90": 3026.0
+  },
+  "share_single_packet": 0.011,
+  "share_lt_8_packets": 0.251,
+  "share_no_reply": 0.014,
+  "test_rows": 17990,
+  "test_flagged_rate": 0.9941,
+  "test_flagged_by_proto": {
+   "tcp": 1.0,
+   "udp": 0.335
+  }
+ },
+ "ransomware": {
+  "rows": 20000,
+  "label": 1,
+  "proto": {
+   "tcp": 0.989,
+   "udp": 0.006,
+   "icmp": 0.005
+  },
+  "conn_state": {
+   "OTH": 0.778,
+   "S0": 0.08,
+   "SH": 0.069,
+   "RSTRH": 0.067,
+   "SHR": 0.003
+  },
+  "service": {
+   "-": 0.979,
+   "gssapi": 0.009,
+   "dce_rpc": 0.006,
+   "dns": 0.005
+  },
+  "top_dst_ports": {
+   "445": 0.662,
+   "4444": 0.118,
+   "7870": 0.029,
+   "135": 0.026,
+   "49235": 0.017,
+   "49236": 0.015
+  },
+  "distinct_dst_ports": 53,
+  "distinct_src_ips": 5,
+  "distinct_dst_ips": 6,
+  "duration_s": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "src_pkts": {
+   "p10": 0.0,
+   "median": 1.0,
+   "p90": 1.0
+  },
+  "dst_pkts": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 1.0
+  },
+  "src_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "dst_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "share_single_packet": 1.0,
+  "share_lt_8_packets": 1.0,
+  "share_no_reply": 0.752,
+  "test_rows": 18009,
+  "test_flagged_rate": 0.9946,
+  "test_flagged_by_proto": {
+   "icmp": 1.0,
+   "tcp": 1.0,
+   "udp": 0.117
+  }
+ },
+ "scanning": {
+  "rows": 20000,
+  "label": 1,
+  "proto": {
+   "tcp": 0.971,
+   "udp": 0.029
+  },
+  "conn_state": {
+   "S0": 0.767,
+   "REJ": 0.196,
+   "SF": 0.032,
+   "RSTO": 0.004,
+   "RSTOS0": 0.0
+  },
+  "service": {
+   "-": 0.968,
+   "dns": 0.029,
+   "ssl": 0.002,
+   "http": 0.001
+  },
+  "top_dst_ports": {
+   "53": 0.03,
+   "113": 0.009,
+   "993": 0.007,
+   "443": 0.007,
+   "25": 0.007,
+   "554": 0.006
+  },
+  "distinct_dst_ports": 999,
+  "distinct_src_ips": 4,
+  "distinct_dst_ips": 26,
+  "duration_s": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.04486200000000004
+  },
+  "src_pkts": {
+   "p10": 1.0,
+   "median": 1.0,
+   "p90": 1.0
+  },
+  "dst_pkts": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 1.0
+  },
+  "src_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "dst_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 0.0
+  },
+  "share_single_packet": 0.767,
+  "share_lt_8_packets": 0.997,
+  "share_no_reply": 0.768,
+  "test_rows": 17969,
+  "test_flagged_rate": 0.9973,
+  "test_flagged_by_proto": {
+   "tcp": 1.0,
+   "udp": 0.907
+  }
+ },
+ "xss": {
+  "rows": 20000,
+  "label": 1,
+  "proto": {
+   "tcp": 0.93,
+   "udp": 0.07
+  },
+  "conn_state": {
+   "SH": 0.521,
+   "S3": 0.13,
+   "SF": 0.104,
+   "S0": 0.103,
+   "RSTR": 0.066
+  },
+  "service": {
+   "-": 0.708,
+   "http": 0.222,
+   "dns": 0.07
+  },
+  "top_dst_ports": {
+   "80": 0.929,
+   "53": 0.07,
+   "443": 0.001
+  },
+  "distinct_dst_ports": 3,
+  "distinct_src_ips": 2,
+  "distinct_dst_ips": 8,
+  "duration_s": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 33.28292810000014
+  },
+  "src_pkts": {
+   "p10": 1.0,
+   "median": 1.0,
+   "p90": 6.0
+  },
+  "dst_pkts": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 6.0
+  },
+  "src_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 2839.0
+  },
+  "dst_bytes": {
+   "p10": 0.0,
+   "median": 0.0,
+   "p90": 1691.3000000000065
+  },
+  "share_single_packet": 0.558,
+  "share_lt_8_packets": 0.758,
+  "share_no_reply": 0.619,
+  "test_rows": 17973,
+  "test_flagged_rate": 0.9877,
+  "test_flagged_by_proto": {
+   "tcp": 1.0,
+   "udp": 0.822
+  }
+ }
+}

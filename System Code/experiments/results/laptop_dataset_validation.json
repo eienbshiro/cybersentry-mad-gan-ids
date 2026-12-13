@@ -1,0 +1,154 @@
+{
+ "laptop_normal_flows_20261119_222119.csv": {
+  "rows": 496,
+  "minutes_covered": 11.5,
+  "largest_gap_s": 11.7,
+  "ip_proto": {
+   "6": 292,
+   "17": 173,
+   "2": 31
+  },
+  "direction": {
+   "outbound": 425,
+   "local-broadcast": 57,
+   "inbound": 14
+  },
+  "end_reason": {
+   "idle": 425,
+   "rst": 28,
+   "fin": 26,
+   "active-timeout": 17
+  },
+  "conn_state": {
+   "OTH": 203,
+   "SF": 175,
+   "S0": 73,
+   "S1": 31,
+   "RSTOS0": 11,
+   "RSTO": 3
+  },
+  "top_dst_ports": {
+   "443": 328,
+   "53": 75,
+   "0": 31,
+   "1900": 17,
+   "8008": 16,
+   "5353": 9,
+   "8009": 6,
+   "51400": 4
+  },
+  "non_finite_values": 0,
+  "negative_values": 0,
+  "flows_with_zero_packets": 0,
+  "totals_inconsistent": 0,
+  "duplicate_feature_rows": 36,
+  "flows_touching_lab_ports": 0,
+  "medians": {
+   "duration": 0.0460965633392334,
+   "src_pkts": 2.0,
+   "dst_pkts": 2.0,
+   "src_bytes": 63.0,
+   "dst_bytes": 62.0
+  },
+  "share_single_packet": 0.119,
+  "share_tcp_complete_SF": 0.353,
+  "collection_meta": {
+   "minutes_completed_approx": 11.3,
+   "minutes_planned": 60,
+   "started": "2026-11-19T22:21:19",
+   "stored": "flow metadata only: no payloads, no IP addresses",
+   "note": "Process was terminated externally after ~11 min (session ended); rows written before that are complete. Flows still open at termination were not written.",
+   "interface": "Wi-Fi",
+   "session": "20261119_222119",
+   "flows": 474,
+   "file": "laptop_normal_flows_20261119_222119.csv"
+  },
+  "problems": [
+   "none"
+  ]
+ },
+ "laptop_normal_flows_20261120_101409.csv": {
+  "rows": 1504,
+  "minutes_covered": 45.0,
+  "largest_gap_s": 18.2,
+  "ip_proto": {
+   "6": 968,
+   "17": 403,
+   "2": 133
+  },
+  "direction": {
+   "outbound": 1203,
+   "local-broadcast": 301
+  },
+  "end_reason": {
+   "idle": 1243,
+   "rst": 170,
+   "fin": 43,
+   "active-timeout": 41,
+   "flush": 7
+  },
+  "conn_state": {
+   "OTH": 678,
+   "SF": 325,
+   "S0": 301,
+   "S1": 77,
+   "RSTOS0": 76,
+   "RSTO": 47
+  },
+  "top_dst_ports": {
+   "443": 1107,
+   "0": 133,
+   "53": 91,
+   "5353": 86,
+   "1900": 78,
+   "80": 5,
+   "67": 4
+  },
+  "non_finite_values": 0,
+  "negative_values": 0,
+  "flows_with_zero_packets": 0,
+  "totals_inconsistent": 0,
+  "duplicate_feature_rows": 202,
+  "flows_touching_lab_ports": 0,
+  "medians": {
+   "duration": 0.0064095258712768555,
+   "src_pkts": 1.0,
+   "dst_pkts": 2.0,
+   "src_bytes": 28.0,
+   "dst_bytes": 24.0
+  },
+  "share_single_packet": 0.193,
+  "share_tcp_complete_SF": 0.216,
+  "collection_meta": {
+   "interface": "Wi-Fi",
+   "started": "2026-11-20T10:14:09",
+   "ended": "2026-11-20T10:59:09",
+   "minutes": 45.0,
+   "flows": 1504,
+   "tracker_stats": {
+    "packets": 36536,
+    "flows_created": 1504,
+    "finished_rst": 170,
+    "finished_fin": 43,
+    "finished_idle": 1243,
+    "finished_active_timeout": 41,
+    "finished_reused": 0,
+    "finished_flush": 7,
+    "evicted_table_full": 0
+   },
+   "stored": "flow metadata only: no payloads, no IP addresses",
+   "tracker_settings": {
+    "tcp_idle": 10.0,
+    "udp_idle": 10.0,
+    "icmp_idle": 5.0,
+    "fin_grace": 1.0,
+    "active_timeout": 120.0
+   },
+   "session": "20261120_101409",
+   "file": "laptop_normal_flows_20261120_101409.csv"
+  },
+  "problems": [
+   "none"
+  ]
+ }
+}

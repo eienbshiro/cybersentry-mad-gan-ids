@@ -1,0 +1,182 @@
+{
+ "model": "original",
+ "threshold": -0.12579065383829247,
+ "intensity": "Low",
+ "duration_s": 60.0,
+ "interface": "Loopback Pseudo-Interface 1",
+ "simulator": {
+  "status": "completed",
+  "flows_recorded": 192,
+  "stats": {
+   "connection_attempts": 101,
+   "successful_connections": 42,
+   "failed_connections": 59,
+   "refused_connections": 0,
+   "timeouts": 59,
+   "requests": 72,
+   "datagrams_sent": 91,
+   "datagrams_received": 31,
+   "bytes_sent": 9405,
+   "bytes_received": 592694,
+   "icmp_echoes": 0
+  },
+  "events": 5
+ },
+ "cybersentry_metrics": {
+  "packets_captured": 1182,
+  "packets_processed": 1182,
+  "packets_dropped_queue_full": 0,
+  "flows_submitted": 287,
+  "flows_dropped_queue_full": 0,
+  "flows_scored": 287,
+  "flows_rejected_error": 0,
+  "anomalous_decisions": 256,
+  "normal_decisions": 31,
+  "alerts_confirmed": 3,
+  "alert_updates_pattern_changed": 3,
+  "duplicate_alerts_suppressed": 241,
+  "inference_per_flow_s": {
+   "n": 287,
+   "mean": 0.0818,
+   "max": 0.3451
+  },
+  "flow_queue_wait_s": {
+   "n": 287,
+   "mean": 0.2036,
+   "max": 0.4083
+  },
+  "decision_latency_s": {
+   "n": 287,
+   "mean": 4.0259,
+   "max": 11.165
+  },
+  "packet_queue_wait_s": {
+   "n": 1182,
+   "mean": 0.0004,
+   "max": 0.014
+  },
+  "packet_queue_depth": 0,
+  "flow_queue_depth": 0,
+  "store_rows_written": 287,
+  "data_store_rows_retained": 100,
+  "flow_log_rows": 287,
+  "tracker": {
+   "packets": 1182,
+   "flows_created": 287,
+   "finished_rst": 150,
+   "finished_fin": 40,
+   "finished_idle": 96,
+   "finished_active_timeout": 0,
+   "finished_reused": 0,
+   "finished_flush": 1,
+   "evicted_table_full": 0
+  }
+ },
+ "flow_decisions": {
+  "simulator_normal": {
+   "ANOMALY": 79,
+   "NORMAL": 31
+  },
+  "simulator_suspicious": {
+   "ANOMALY": 160,
+   "NORMAL": 0
+  },
+  "background_other_programs": {
+   "ANOMALY": 17,
+   "NORMAL": 0
+  },
+  "normal_false_positive_rate": 0.7182,
+  "suspicious_detection_rate": 1.0,
+  "sim_flow_records_seen_by_cybersentry": "190/192"
+ },
+ "alerts": [
+  {
+   "id": "1",
+   "name": "High-frequency anomalous connections",
+   "dr_score": 0.683,
+   "flows": "3",
+   "traffic": "normal",
+   "composition": {
+    "normal": 20,
+    "attack-like": 20,
+    "background": 0
+   }
+  },
+  {
+   "id": "2",
+   "name": "Repeated refused connections",
+   "dr_score": 0.36,
+   "flows": "3",
+   "traffic": "attack-like",
+   "composition": {
+    "normal": 1,
+    "attack-like": 139,
+    "background": 12
+   }
+  },
+  {
+   "id": "4",
+   "name": "Repeated unanswered connection attempts",
+   "dr_score": 0.337,
+   "flows": "3",
+   "traffic": "normal",
+   "composition": {
+    "normal": 58,
+    "attack-like": 0,
+    "background": 0
+   }
+  }
+ ],
+ "alerts_summary": {
+  "confirmed": 3,
+  "on_suspicious_traffic": 1,
+  "false_alerts_on_simulator_normal": 2,
+  "false_alerts_on_background": 0
+ },
+ "suspicious_events": [
+  {
+   "profile": "tcp_port_scan",
+   "ton_type": "scanning",
+   "sim_flows": 30,
+   "flows_scored_by_cybersentry": 59,
+   "anomalous": 59,
+   "alerted": true
+  },
+  {
+   "profile": "dos_refused_flood",
+   "ton_type": "dos",
+   "sim_flows": 20,
+   "flows_scored_by_cybersentry": 55,
+   "anomalous": 55,
+   "alerted": true
+  },
+  {
+   "profile": "password_guessing",
+   "ton_type": "password",
+   "sim_flows": 10,
+   "flows_scored_by_cybersentry": 10,
+   "anomalous": 10,
+   "alerted": true
+  },
+  {
+   "profile": "backdoor_callback",
+   "ton_type": "backdoor",
+   "sim_flows": 10,
+   "flows_scored_by_cybersentry": 26,
+   "anomalous": 26,
+   "alerted": true
+  },
+  {
+   "profile": "injection_pattern",
+   "ton_type": "injection",
+   "sim_flows": 10,
+   "flows_scored_by_cybersentry": 10,
+   "anomalous": 10,
+   "alerted": true
+  }
+ ],
+ "missed_events": [],
+ "flow_log": "System Code\\data\\live_logs\\live_flows_20261120_104743.csv",
+ "alert_log": "System Code\\data\\live_logs\\live_alerts_20261120_104747.csv",
+ "simulator_log": "Live_simulation\\logs\\20261120_104741_mixed_low.json"
+}

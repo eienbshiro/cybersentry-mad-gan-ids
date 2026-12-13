@@ -1,0 +1,546 @@
+{
+ "trained_threshold": -0.12579065383829247,
+ "lab_ports": {
+  "http": 80,
+  "ftp": 21,
+  "tcp": 18090,
+  "dns": 53,
+  "sink": 18054
+ },
+ "profiles": {
+  "normal_web_browsing": {
+   "flows": 10,
+   "packets": 130,
+   "packets_per_flow": {
+    "min": 13,
+    "max": 13,
+    "flows_ge_5": 10,
+    "flows_ge_8": 10
+   },
+   "flows_captured": 10,
+   "warm_live_threshold_after_warmup": 0.07666106517635932,
+   "warm (CyberSentry as deployed)": {
+    "scoring_events": 90,
+    "flows_scored": 10,
+    "raw_score": {
+     "min": 0.021910188439878908,
+     "median": 0.031246873076962167,
+     "max": 0.10160502414325978
+    },
+    "raw_mse_median": 0.1635664701461792,
+    "above_trained_threshold": 90,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     0.07666106517635932,
+     0.07666106517635932
+    ],
+    "above_live_threshold": 10,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 1,
+    "max_events_per_flow": 9,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     90
+    ],
+    "inference_calls": 90
+   },
+   "flows_in_cybersentry_extractor": 10,
+   "cold (CyberSentry as deployed)": {
+    "scoring_events": 90,
+    "flows_scored": 10,
+    "raw_score": {
+     "min": 0.021910188439878908,
+     "median": 0.031246873076962167,
+     "max": 0.10160502414325978
+    },
+    "raw_mse_median": 0.1635664701461792,
+    "above_trained_threshold": 90,
+    "events_during_calibration": 29,
+    "live_threshold": [
+     0.11106471915481284,
+     0.11106471915481284
+    ],
+    "above_live_threshold": 0,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 0,
+    "max_events_per_flow": 9,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     90
+    ]
+   },
+   "counterfactual: calibration off, trained threshold + vote (analysis only)": {
+    "scoring_events": 90,
+    "flows_scored": 10,
+    "raw_score": {
+     "min": 0.021910188439878908,
+     "median": 0.031246873076962167,
+     "max": 0.10160502414325978
+    },
+    "raw_mse_median": 0.1635664701461792,
+    "above_trained_threshold": 90,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     -0.12579065383829247,
+     -0.12579065383829247
+    ],
+    "above_live_threshold": 90,
+    "flows_with_4_of_5_votes": 10,
+    "max_votes_any_flow": 5,
+    "max_events_per_flow": 9,
+    "gate_anomaly_events": 60,
+    "flows_alerted": 10,
+    "dashboard_rows_written_anomaly_normal": [
+     60,
+     30
+    ]
+   }
+  },
+  "normal_iot_telemetry": {
+   "flows": 30,
+   "packets": 30,
+   "packets_per_flow": {
+    "min": 1,
+    "max": 1,
+    "flows_ge_5": 0,
+    "flows_ge_8": 0
+   },
+   "flows_captured": 30,
+   "warm_live_threshold_after_warmup": 0.07694989973561056,
+   "warm (CyberSentry as deployed)": {
+    "scoring_events": 0,
+    "flows_scored": 0,
+    "raw_score": {
+     "min": null,
+     "median": null,
+     "max": null
+    },
+    "raw_mse_median": null,
+    "above_trained_threshold": 0,
+    "events_during_calibration": 0,
+    "live_threshold": null,
+    "above_live_threshold": 0,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 0,
+    "max_events_per_flow": 0,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     0
+    ],
+    "inference_calls": 0
+   },
+   "flows_in_cybersentry_extractor": 30,
+   "cold (CyberSentry as deployed)": {
+    "scoring_events": 0,
+    "flows_scored": 0,
+    "raw_score": {
+     "min": null,
+     "median": null,
+     "max": null
+    },
+    "raw_mse_median": null,
+    "above_trained_threshold": 0,
+    "events_during_calibration": 0,
+    "live_threshold": null,
+    "above_live_threshold": 0,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 0,
+    "max_events_per_flow": 0,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     0
+    ]
+   },
+   "counterfactual: calibration off, trained threshold + vote (analysis only)": {
+    "scoring_events": 0,
+    "flows_scored": 0,
+    "raw_score": {
+     "min": null,
+     "median": null,
+     "max": null
+    },
+    "raw_mse_median": null,
+    "above_trained_threshold": 0,
+    "events_during_calibration": 0,
+    "live_threshold": null,
+    "above_live_threshold": 0,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 0,
+    "max_events_per_flow": 0,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     0
+    ]
+   }
+  },
+  "backdoor_callback": {
+   "flows": 20,
+   "packets": 92,
+   "packets_per_flow": {
+    "min": 4,
+    "max": 6,
+    "flows_ge_5": 6,
+    "flows_ge_8": 0
+   },
+   "flows_captured": 20,
+   "warm_live_threshold_after_warmup": 0.07700769362033916,
+   "warm (CyberSentry as deployed)": {
+    "scoring_events": 12,
+    "flows_scored": 6,
+    "raw_score": {
+     "min": 0.07969626311343747,
+     "median": 0.10220892289214778,
+     "max": 0.10242863389461065
+    },
+    "raw_mse_median": 0.3397965133190155,
+    "above_trained_threshold": 12,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     0.07700769362033916,
+     0.07700769362033916
+    ],
+    "above_live_threshold": 12,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 2,
+    "max_events_per_flow": 2,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     12
+    ],
+    "inference_calls": 12
+   },
+   "flows_in_cybersentry_extractor": 20,
+   "cold (CyberSentry as deployed)": {
+    "scoring_events": 12,
+    "flows_scored": 6,
+    "raw_score": {
+     "min": 0.07969626311343747,
+     "median": 0.10220892289214778,
+     "max": 0.10242863389461065
+    },
+    "raw_mse_median": 0.3397965133190155,
+    "above_trained_threshold": 12,
+    "events_during_calibration": 12,
+    "live_threshold": null,
+    "above_live_threshold": 0,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 0,
+    "max_events_per_flow": 2,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     12
+    ]
+   },
+   "counterfactual: calibration off, trained threshold + vote (analysis only)": {
+    "scoring_events": 12,
+    "flows_scored": 6,
+    "raw_score": {
+     "min": 0.07969626311343747,
+     "median": 0.10220892289214778,
+     "max": 0.10242863389461065
+    },
+    "raw_mse_median": 0.3397965133190155,
+    "above_trained_threshold": 12,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     -0.12579065383829247,
+     -0.12579065383829247
+    ],
+    "above_live_threshold": 12,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 2,
+    "max_events_per_flow": 2,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     12
+    ]
+   }
+  },
+  "password_guessing": {
+   "flows": 20,
+   "packets": 300,
+   "packets_per_flow": {
+    "min": 15,
+    "max": 15,
+    "flows_ge_5": 20,
+    "flows_ge_8": 20
+   },
+   "flows_captured": 20,
+   "warm_live_threshold_after_warmup": 0.07700769362033916,
+   "warm (CyberSentry as deployed)": {
+    "scoring_events": 220,
+    "flows_scored": 20,
+    "raw_score": {
+     "min": 0.02853502213587844,
+     "median": 0.03628624360784094,
+     "max": 0.11037796198288874
+    },
+    "raw_mse_median": 0.17554698884487152,
+    "above_trained_threshold": 220,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     0.07700769362033916,
+     0.07700769362033916
+    ],
+    "above_live_threshold": 60,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 3,
+    "max_events_per_flow": 11,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     220
+    ],
+    "inference_calls": 220
+   },
+   "flows_in_cybersentry_extractor": 20,
+   "cold (CyberSentry as deployed)": {
+    "scoring_events": 220,
+    "flows_scored": 20,
+    "raw_score": {
+     "min": 0.02853502213587844,
+     "median": 0.03628624360784094,
+     "max": 0.11037796198288874
+    },
+    "raw_mse_median": 0.17554698884487152,
+    "above_trained_threshold": 220,
+    "events_during_calibration": 29,
+    "live_threshold": [
+     0.11919471323885683,
+     0.11919471323885683
+    ],
+    "above_live_threshold": 0,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 0,
+    "max_events_per_flow": 11,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     220
+    ]
+   },
+   "counterfactual: calibration off, trained threshold + vote (analysis only)": {
+    "scoring_events": 220,
+    "flows_scored": 20,
+    "raw_score": {
+     "min": 0.02853502213587844,
+     "median": 0.03628624360784094,
+     "max": 0.11037796198288874
+    },
+    "raw_mse_median": 0.17554698884487152,
+    "above_trained_threshold": 220,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     -0.12579065383829247,
+     -0.12579065383829247
+    ],
+    "above_live_threshold": 220,
+    "flows_with_4_of_5_votes": 20,
+    "max_votes_any_flow": 5,
+    "max_events_per_flow": 11,
+    "gate_anomaly_events": 160,
+    "flows_alerted": 20,
+    "dashboard_rows_written_anomaly_normal": [
+     160,
+     60
+    ]
+   }
+  },
+  "normal_file_transfer": {
+   "flows": 2,
+   "packets": 37,
+   "packets_per_flow": {
+    "min": 18,
+    "max": 19,
+    "flows_ge_5": 2,
+    "flows_ge_8": 2
+   },
+   "flows_captured": 2,
+   "warm_live_threshold_after_warmup": 0.07677919598925755,
+   "warm (CyberSentry as deployed)": {
+    "scoring_events": 29,
+    "flows_scored": 2,
+    "raw_score": {
+     "min": 0.03064568768508824,
+     "median": 0.15445820165594815,
+     "max": 0.16468955364383353
+    },
+    "raw_mse_median": 1.715120792388916,
+    "above_trained_threshold": 29,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     0.07677919598925755,
+     0.07677919598925755
+    ],
+    "above_live_threshold": 25,
+    "flows_with_4_of_5_votes": 2,
+    "max_votes_any_flow": 5,
+    "max_events_per_flow": 15,
+    "gate_anomaly_events": 17,
+    "flows_alerted": 2,
+    "dashboard_rows_written_anomaly_normal": [
+     17,
+     12
+    ],
+    "inference_calls": 29
+   },
+   "flows_in_cybersentry_extractor": 2,
+   "cold (CyberSentry as deployed)": {
+    "scoring_events": 29,
+    "flows_scored": 2,
+    "raw_score": {
+     "min": 0.03064568768508824,
+     "median": 0.15445820165594815,
+     "max": 0.16468955364383353
+    },
+    "raw_mse_median": 1.715120792388916,
+    "above_trained_threshold": 29,
+    "events_during_calibration": 29,
+    "live_threshold": null,
+    "above_live_threshold": 0,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 0,
+    "max_events_per_flow": 15,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     29
+    ]
+   },
+   "counterfactual: calibration off, trained threshold + vote (analysis only)": {
+    "scoring_events": 29,
+    "flows_scored": 2,
+    "raw_score": {
+     "min": 0.03064568768508824,
+     "median": 0.15445820165594815,
+     "max": 0.16468955364383353
+    },
+    "raw_mse_median": 1.715120792388916,
+    "above_trained_threshold": 29,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     -0.12579065383829247,
+     -0.12579065383829247
+    ],
+    "above_live_threshold": 29,
+    "flows_with_4_of_5_votes": 2,
+    "max_votes_any_flow": 5,
+    "max_events_per_flow": 15,
+    "gate_anomaly_events": 23,
+    "flows_alerted": 2,
+    "dashboard_rows_written_anomaly_normal": [
+     23,
+     6
+    ]
+   }
+  },
+  "tcp_port_scan": {
+   "flows": 60,
+   "packets": 239,
+   "packets_per_flow": {
+    "min": 2,
+    "max": 7,
+    "flows_ge_5": 1,
+    "flows_ge_8": 0
+   },
+   "flows_captured": 60,
+   "warm_live_threshold_after_warmup": 0.0767319388685027,
+   "warm (CyberSentry as deployed)": {
+    "scoring_events": 3,
+    "flows_scored": 1,
+    "raw_score": {
+     "min": 0.0669210057258054,
+     "median": 0.07129349269492513,
+     "max": 0.10545569769315177
+    },
+    "raw_mse_median": 0.2410172075033188,
+    "above_trained_threshold": 3,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     0.0767319388685027,
+     0.0767319388685027
+    ],
+    "above_live_threshold": 1,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 1,
+    "max_events_per_flow": 3,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     3
+    ],
+    "inference_calls": 3
+   },
+   "flows_in_cybersentry_extractor": 60,
+   "cold (CyberSentry as deployed)": {
+    "scoring_events": 3,
+    "flows_scored": 1,
+    "raw_score": {
+     "min": 0.0669210057258054,
+     "median": 0.07129349269492513,
+     "max": 0.10545569769315177
+    },
+    "raw_mse_median": 0.2410172075033188,
+    "above_trained_threshold": 3,
+    "events_during_calibration": 3,
+    "live_threshold": null,
+    "above_live_threshold": 0,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 0,
+    "max_events_per_flow": 3,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     3
+    ]
+   },
+   "counterfactual: calibration off, trained threshold + vote (analysis only)": {
+    "scoring_events": 3,
+    "flows_scored": 1,
+    "raw_score": {
+     "min": 0.0669210057258054,
+     "median": 0.07129349269492513,
+     "max": 0.10545569769315177
+    },
+    "raw_mse_median": 0.2410172075033188,
+    "above_trained_threshold": 3,
+    "events_during_calibration": 0,
+    "live_threshold": [
+     -0.12579065383829247,
+     -0.12579065383829247
+    ],
+    "above_live_threshold": 3,
+    "flows_with_4_of_5_votes": 0,
+    "max_votes_any_flow": 3,
+    "max_events_per_flow": 3,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "dashboard_rows_written_anomaly_normal": [
+     0,
+     3
+    ]
+   }
+  }
+ }
+}

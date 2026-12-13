@@ -1,0 +1,149 @@
+{
+ "interface": "Loopback Pseudo-Interface 1",
+ "target": "127.0.0.1",
+ "lab_ports": {
+  "http": 80,
+  "ftp": 21,
+  "tcp": 18090,
+  "dns": 53,
+  "sink": 18054
+ },
+ "model_threshold": -0.12579065383829247,
+ "warmup": [
+  "normal_long_session",
+  {
+   "session_s": 8,
+   "interval_s": 0.1
+  }
+ ],
+ "results": [
+  {
+   "profile": "normal_web_browsing",
+   "ground_truth": "normal",
+   "ton_type": "normal",
+   "status": "completed",
+   "params": {
+    "requests": 15,
+    "interval_s": 0.5,
+    "duration_s": 60,
+    "rate_per_s": 20.0
+   },
+   "generated": {
+    "attempts": 15,
+    "ok": 15,
+    "failed": 0,
+    "requests": 15,
+    "datagrams": 0,
+    "echoes": 0,
+    "bytes_sent": 1686,
+    "bytes_received": 31140,
+    "flows": 15,
+    "seconds": 8.3
+   },
+   "captured": {
+    "independent_packets": 195,
+    "flows_in_independent_capture": 15,
+    "cybersentry_packets": 0,
+    "flows_seen_by_cybersentry": 0
+   },
+   "features": {
+    "flows_with_valid_vectors": 0,
+    "flow_packets": {
+     "min": 0,
+     "max": 0
+    },
+    "flows_ge_5_packets": 0,
+    "flows_ge_8_packets": 0
+   },
+   "scored": {
+    "scoring_events": 0,
+    "flows_scored": 0,
+    "median_score": null
+   },
+   "model": {
+    "events_above_threshold": 0,
+    "share": null,
+    "threshold": -0.12579065383829247
+   },
+   "dashboard": {
+    "live_threshold_after_warmup": 0.1512935390445523,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "data_store_anomaly_rows_all_traffic": 0,
+    "data_store_normal_rows_all_traffic": 107
+   },
+   "analysis_final_flow": {
+    "flows": 0,
+    "flagged": 0,
+    "share": null
+   },
+   "cybersentry_backlog_s": 4.1,
+   "pass": 1
+  },
+  {
+   "profile": "tcp_port_scan",
+   "ground_truth": "attack-like",
+   "ton_type": "scanning",
+   "status": "completed",
+   "params": {
+    "port_start": 1,
+    "port_end": 300,
+    "concurrency": 4,
+    "timeout_s": 0.5,
+    "duration_s": 60,
+    "rate_per_s": 40.0
+   },
+   "generated": {
+    "attempts": 300,
+    "ok": 3,
+    "failed": 297,
+    "requests": 0,
+    "datagrams": 0,
+    "echoes": 0,
+    "bytes_sent": 0,
+    "bytes_received": 0,
+    "flows": 300,
+    "seconds": 38.5
+   },
+   "captured": {
+    "independent_packets": 1175,
+    "flows_in_independent_capture": 299,
+    "cybersentry_packets": 0,
+    "flows_seen_by_cybersentry": 0
+   },
+   "features": {
+    "flows_with_valid_vectors": 0,
+    "flow_packets": {
+     "min": 0,
+     "max": 0
+    },
+    "flows_ge_5_packets": 0,
+    "flows_ge_8_packets": 0
+   },
+   "scored": {
+    "scoring_events": 0,
+    "flows_scored": 0,
+    "median_score": null
+   },
+   "model": {
+    "events_above_threshold": 0,
+    "share": null,
+    "threshold": -0.12579065383829247
+   },
+   "dashboard": {
+    "live_threshold_after_warmup": 0.14051124143021743,
+    "gate_anomaly_events": 0,
+    "flows_alerted": 0,
+    "data_store_anomaly_rows_all_traffic": 150,
+    "data_store_normal_rows_all_traffic": 91
+   },
+   "analysis_final_flow": {
+    "flows": 0,
+    "flagged": 0,
+    "share": null
+   },
+   "cybersentry_backlog_s": 4.0,
+   "pass": 1
+  }
+ ]
+}

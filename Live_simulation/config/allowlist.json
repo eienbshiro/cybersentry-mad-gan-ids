@@ -1,0 +1,4 @@
+{
+  "comment": "Private lab hosts you own or are authorized to test. Loopback needs no entry.",
+  "allowed_private_targets": []
+}

@@ -1,0 +1,373 @@
+{
+  "setup": {
+    "features": [
+      "src_port",
+      "dst_port",
+      "proto",
+      "duration",
+      "src_bytes",
+      "dst_bytes",
+      "src_pkts",
+      "src_ip_bytes",
+      "dst_pkts",
+      "dst_ip_bytes",
+      "total_bytes",
+      "total_pkts",
+      "byte_rate",
+      "pkt_rate",
+      "avg_src_pkt_size",
+      "avg_dst_pkt_size",
+      "src_dst_byte_ratio",
+      "src_dst_pkt_ratio"
+    ],
+    "splits": {
+      "train": 30000,
+      "val": 26104,
+      "test": 154939
+    },
+    "threshold_rule": "best validation F1 with validation recall >= 0.90",
+    "steps": 800,
+    "batch": 512,
+    "seeds": [
+      42,
+      7,
+      123
+    ]
+  },
+  "results": [
+    {
+      "model": "M0 deployed MAD-GAN",
+      "threshold_from_validation": -0.12579065383829247,
+      "val": {
+        "recall": 0.9635,
+        "fpr": 0.0517,
+        "f1": 0.9656,
+        "roc_auc": 0.9812
+      },
+      "test": {
+        "tn": 9455,
+        "fp": 545,
+        "fn": 5366,
+        "tp": 139573,
+        "accuracy": 0.9618,
+        "precision": 0.9961,
+        "recall": 0.963,
+        "f1": 0.9793,
+        "fpr": 0.0545,
+        "roc_auc": 0.9792
+      },
+      "test_per_type_flagged": {
+        "backdoor": 0.9996,
+        "ddos": 0.8264,
+        "dos": 0.9217,
+        "injection": 0.9957,
+        "mitm": 0.7176,
+        "normal": 0.0545,
+        "password": 0.9941,
+        "ransomware": 0.9946,
+        "scanning": 0.9973,
+        "xss": 0.9877
+      }
+    },
+    {
+      "model": "B1 IsolationForest on 18 features",
+      "threshold_from_validation": -0.17818677342405315,
+      "val": {
+        "recall": 0.9738,
+        "fpr": 0.22,
+        "f1": 0.9229,
+        "roc_auc": 0.9036
+      },
+      "test": {
+        "tn": 7705,
+        "fp": 2295,
+        "fn": 3839,
+        "tp": 141100,
+        "accuracy": 0.9604,
+        "precision": 0.984,
+        "recall": 0.9735,
+        "f1": 0.9787,
+        "fpr": 0.2295,
+        "roc_auc": 0.8993
+      },
+      "test_per_type_flagged": {
+        "backdoor": 0.9998,
+        "ddos": 0.8436,
+        "dos": 0.9568,
+        "injection": 0.9989,
+        "mitm": 0.9728,
+        "normal": 0.2295,
+        "password": 0.9992,
+        "ransomware": 0.9927,
+        "scanning": 0.9996,
+        "xss": 0.9976
+      }
+    },
+    {
+      "model": "B2 autoencoder (no discriminator) seed 42",
+      "threshold_from_validation": -0.14609677391352383,
+      "val": {
+        "recall": 0.9621,
+        "fpr": 0.0681,
+        "f1": 0.96,
+        "roc_auc": 0.9782
+      },
+      "test": {
+        "tn": 9280,
+        "fp": 720,
+        "fn": 5542,
+        "tp": 139397,
+        "accuracy": 0.9596,
+        "precision": 0.9949,
+        "recall": 0.9618,
+        "f1": 0.978,
+        "fpr": 0.072,
+        "roc_auc": 0.9773
+      },
+      "test_per_type_flagged": {
+        "backdoor": 0.9996,
+        "ddos": 0.8098,
+        "dos": 0.9219,
+        "injection": 0.9969,
+        "mitm": 0.6621,
+        "normal": 0.072,
+        "password": 0.9934,
+        "ransomware": 0.9946,
+        "scanning": 0.9971,
+        "xss": 0.9969
+      },
+      "train_seconds": 28.1
+    },
+    {
+      "model": "M1 MAD-GAN retrained seed 42",
+      "threshold_from_validation": -0.15244884195989628,
+      "val": {
+        "recall": 0.9619,
+        "fpr": 0.0651,
+        "f1": 0.9608,
+        "roc_auc": 0.9783
+      },
+      "test": {
+        "tn": 9313,
+        "fp": 687,
+        "fn": 5625,
+        "tp": 139314,
+        "accuracy": 0.9593,
+        "precision": 0.9951,
+        "recall": 0.9612,
+        "f1": 0.9778,
+        "fpr": 0.0687,
+        "roc_auc": 0.9771
+      },
+      "test_per_type_flagged": {
+        "backdoor": 0.9996,
+        "ddos": 0.8085,
+        "dos": 0.9224,
+        "injection": 0.9955,
+        "mitm": 0.6851,
+        "normal": 0.0687,
+        "password": 0.9938,
+        "ransomware": 0.9946,
+        "scanning": 0.9972,
+        "xss": 0.9928
+      },
+      "train_seconds": 56.3
+    },
+    {
+      "model": "B2 autoencoder (no discriminator) seed 7",
+      "threshold_from_validation": -0.1455750902467875,
+      "val": {
+        "recall": 0.9632,
+        "fpr": 0.0587,
+        "f1": 0.9634,
+        "roc_auc": 0.9801
+      },
+      "test": {
+        "tn": 9383,
+        "fp": 617,
+        "fn": 5466,
+        "tp": 139473,
+        "accuracy": 0.9607,
+        "precision": 0.9956,
+        "recall": 0.9623,
+        "f1": 0.9787,
+        "fpr": 0.0617,
+        "roc_auc": 0.9783
+      },
+      "test_per_type_flagged": {
+        "backdoor": 0.9996,
+        "ddos": 0.8165,
+        "dos": 0.922,
+        "injection": 0.9972,
+        "mitm": 0.6318,
+        "normal": 0.0617,
+        "password": 0.9934,
+        "ransomware": 0.9946,
+        "scanning": 0.9971,
+        "xss": 0.9957
+      },
+      "train_seconds": 27.8
+    },
+    {
+      "model": "M1 MAD-GAN retrained seed 7",
+      "threshold_from_validation": -0.1438241117092307,
+      "val": {
+        "recall": 0.963,
+        "fpr": 0.0549,
+        "f1": 0.9644,
+        "roc_auc": 0.9806
+      },
+      "test": {
+        "tn": 9424,
+        "fp": 576,
+        "fn": 5429,
+        "tp": 139510,
+        "accuracy": 0.9612,
+        "precision": 0.9959,
+        "recall": 0.9625,
+        "f1": 0.9789,
+        "fpr": 0.0576,
+        "roc_auc": 0.9788
+      },
+      "test_per_type_flagged": {
+        "backdoor": 0.9996,
+        "ddos": 0.8122,
+        "dos": 0.9214,
+        "injection": 0.9976,
+        "mitm": 0.7165,
+        "normal": 0.0576,
+        "password": 0.9946,
+        "ransomware": 0.9946,
+        "scanning": 0.9973,
+        "xss": 0.9963
+      },
+      "train_seconds": 55.7
+    },
+    {
+      "model": "B2 autoencoder (no discriminator) seed 123",
+      "threshold_from_validation": -0.13118620111771284,
+      "val": {
+        "recall": 0.9664,
+        "fpr": 0.0452,
+        "f1": 0.9691,
+        "roc_auc": 0.977
+      },
+      "test": {
+        "tn": 9496,
+        "fp": 504,
+        "fn": 4921,
+        "tp": 140018,
+        "accuracy": 0.965,
+        "precision": 0.9964,
+        "recall": 0.966,
+        "f1": 0.981,
+        "fpr": 0.0504,
+        "roc_auc": 0.9754
+      },
+      "test_per_type_flagged": {
+        "backdoor": 0.9996,
+        "ddos": 0.8409,
+        "dos": 0.924,
+        "injection": 0.9961,
+        "mitm": 0.7636,
+        "normal": 0.0504,
+        "password": 0.9949,
+        "ransomware": 0.9946,
+        "scanning": 0.9971,
+        "xss": 0.9922
+      },
+      "train_seconds": 26.9
+    },
+    {
+      "model": "M1 MAD-GAN retrained seed 123",
+      "threshold_from_validation": -0.13647322877684542,
+      "val": {
+        "recall": 0.9683,
+        "fpr": 0.0487,
+        "f1": 0.969,
+        "roc_auc": 0.9789
+      },
+      "test": {
+        "tn": 9478,
+        "fp": 522,
+        "fn": 4658,
+        "tp": 140281,
+        "accuracy": 0.9666,
+        "precision": 0.9963,
+        "recall": 0.9679,
+        "f1": 0.9819,
+        "fpr": 0.0522,
+        "roc_auc": 0.9772
+      },
+      "test_per_type_flagged": {
+        "backdoor": 0.9996,
+        "ddos": 0.8428,
+        "dos": 0.9288,
+        "injection": 0.9949,
+        "mitm": 0.795,
+        "normal": 0.0522,
+        "password": 0.9953,
+        "ransomware": 0.9946,
+        "scanning": 0.9976,
+        "xss": 0.9987
+      },
+      "train_seconds": 57.7
+    }
+  ],
+  "summary_over_seeds": {
+    "B2 autoencoder": {
+      "roc_auc": {
+        "mean": 0.977,
+        "min": 0.9754,
+        "max": 0.9783
+      },
+      "recall": {
+        "mean": 0.9634,
+        "min": 0.9618,
+        "max": 0.966
+      },
+      "fpr": {
+        "mean": 0.0614,
+        "min": 0.0504,
+        "max": 0.072
+      },
+      "f1": {
+        "mean": 0.9792,
+        "min": 0.978,
+        "max": 0.981
+      },
+      "accuracy": {
+        "mean": 0.9618,
+        "min": 0.9596,
+        "max": 0.965
+      }
+    },
+    "M1 MAD-GAN retrained": {
+      "roc_auc": {
+        "mean": 0.9777,
+        "min": 0.9771,
+        "max": 0.9788
+      },
+      "recall": {
+        "mean": 0.9639,
+        "min": 0.9612,
+        "max": 0.9679
+      },
+      "fpr": {
+        "mean": 0.0595,
+        "min": 0.0522,
+        "max": 0.0687
+      },
+      "f1": {
+        "mean": 0.9795,
+        "min": 0.9778,
+        "max": 0.9819
+      },
+      "accuracy": {
+        "mean": 0.9624,
+        "min": 0.9593,
+        "max": 0.9666
+      }
+    }
+  }
+}

@@ -1,0 +1,467 @@
+{
+ "data": {
+  "ton": {
+   "train": 30000,
+   "val": 26104,
+   "test": 154939
+  },
+  "laptop_sessions": {
+   "20261119_222119": 496,
+   "20261120_101409": 1504
+  },
+  "laptop_today": "20261120_101409",
+  "laptop_split_rows": {
+   "train": 991,
+   "val": 249,
+   "test": 221
+  },
+  "laptop_dropped_near_boundaries": 43,
+  "laptop_other_sessions_test_rows": 496,
+  "sim_rows": {
+   "train": {
+    "normal": 187,
+    "attack-like": 0
+   },
+   "val": {
+    "normal": 94,
+    "attack-like": 452
+   },
+   "test": {
+    "normal": 119,
+    "attack-like": 706
+   }
+  }
+ },
+ "models": {
+  "original (System Code/model, unchanged)": {
+   "threshold": -0.12579065383829247,
+   "validation_pooled": {
+    "n": 26899,
+    "tn": 9535,
+    "fp": 808,
+    "fn": 684,
+    "tp": 15872,
+    "fpr": 0.0781,
+    "recall": 0.9587,
+    "precision": 0.9516,
+    "f1": 0.9551,
+    "accuracy": 0.9445,
+    "roc_auc": 0.969
+   },
+   "TON_IoT test split (normal + attacks)": {
+    "n": 154939,
+    "tn": 9455,
+    "fp": 545,
+    "fn": 5366,
+    "tp": 139573,
+    "fpr": 0.0545,
+    "recall": 0.963,
+    "precision": 0.9961,
+    "f1": 0.9793,
+    "accuracy": 0.9618,
+    "roc_auc": 0.9792,
+    "ms_per_flow": 0.128
+   },
+   "Laptop Wi-Fi normal, held-out time block": {
+    "n": 221,
+    "tn": 11,
+    "fp": 210,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.9502,
+    "recall": 0.0,
+    "ms_per_flow": 1.035
+   },
+   "Laptop Wi-Fi normal, other session (other day)": {
+    "n": 496,
+    "tn": 50,
+    "fp": 446,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.8992,
+    "recall": 0.0,
+    "ms_per_flow": 0.508
+   },
+   "Simulator normal, test sessions": {
+    "n": 119,
+    "tn": 40,
+    "fp": 79,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.6639,
+    "recall": 0.0,
+    "ms_per_flow": 1.723
+   },
+   "Simulator suspicious, test sessions": {
+    "n": 706,
+    "tn": 0,
+    "fp": 0,
+    "fn": 129,
+    "tp": 577,
+    "fpr": null,
+    "recall": 0.8173,
+    "ms_per_flow": 0.371
+   },
+   "Simulator mixed test sessions (normal + suspicious)": {
+    "n": 825,
+    "tn": 40,
+    "fp": 79,
+    "fn": 129,
+    "tp": 577,
+    "fpr": 0.6639,
+    "recall": 0.8173,
+    "precision": 0.8796,
+    "f1": 0.8473,
+    "accuracy": 0.7479,
+    "roc_auc": 0.7534,
+    "ms_per_flow": 0.343
+   },
+   "simulator_suspicious_detected_by_profile": {
+    "backdoor_callback": 1.0,
+    "ddos_multi_source": 0.8,
+    "dos_refused_flood": 1.0,
+    "http_request_flood": 1.0,
+    "injection_pattern": 1.0,
+    "large_upload": 1.0,
+    "password_guessing#ftp": 1.0,
+    "password_guessing#http": 1.0,
+    "tcp_port_scan": 1.0,
+    "udp_dns_flood": 0.0,
+    "udp_port_probe": 0.0,
+    "xss_pattern": 1.0
+   },
+   "simulator_normal_flagged_by_profile": {
+    "normal_dns_lookups": 0.0,
+    "normal_file_transfer": 1.0,
+    "normal_iot_telemetry": 1.0,
+    "normal_long_session": 1.0,
+    "normal_web_browsing": 1.0
+   }
+  },
+  "original + macro threshold (threshold-only control)": {
+   "threshold": 0.035973083858402366,
+   "validation_pooled": {
+    "n": 26899,
+    "tn": 10123,
+    "fp": 220,
+    "fn": 5035,
+    "tp": 11521,
+    "fpr": 0.0213,
+    "recall": 0.6959,
+    "precision": 0.9813,
+    "f1": 0.8143,
+    "accuracy": 0.8046,
+    "roc_auc": 0.969
+   },
+   "TON_IoT test split (normal + attacks)": {
+    "n": 154939,
+    "tn": 9839,
+    "fp": 161,
+    "fn": 44865,
+    "tp": 100074,
+    "fpr": 0.0161,
+    "recall": 0.6905,
+    "precision": 0.9984,
+    "f1": 0.8164,
+    "accuracy": 0.7094,
+    "roc_auc": 0.9792,
+    "ms_per_flow": 0.127
+   },
+   "Laptop Wi-Fi normal, held-out time block": {
+    "n": 221,
+    "tn": 144,
+    "fp": 77,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.3484,
+    "recall": 0.0,
+    "ms_per_flow": 1.033
+   },
+   "Laptop Wi-Fi normal, other session (other day)": {
+    "n": 496,
+    "tn": 272,
+    "fp": 224,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.4516,
+    "recall": 0.0,
+    "ms_per_flow": 0.519
+   },
+   "Simulator normal, test sessions": {
+    "n": 119,
+    "tn": 65,
+    "fp": 54,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.4538,
+    "recall": 0.0,
+    "ms_per_flow": 1.72
+   },
+   "Simulator suspicious, test sessions": {
+    "n": 706,
+    "tn": 0,
+    "fp": 0,
+    "fn": 251,
+    "tp": 455,
+    "fpr": null,
+    "recall": 0.6445,
+    "ms_per_flow": 0.365
+   },
+   "Simulator mixed test sessions (normal + suspicious)": {
+    "n": 825,
+    "tn": 65,
+    "fp": 54,
+    "fn": 251,
+    "tp": 455,
+    "fpr": 0.4538,
+    "recall": 0.6445,
+    "precision": 0.8939,
+    "f1": 0.749,
+    "accuracy": 0.6303,
+    "roc_auc": 0.7534,
+    "ms_per_flow": 0.329
+   },
+   "simulator_suspicious_detected_by_profile": {
+    "backdoor_callback": 1.0,
+    "ddos_multi_source": 0.0,
+    "dos_refused_flood": 1.0,
+    "http_request_flood": 0.0,
+    "injection_pattern": 0.0,
+    "large_upload": 1.0,
+    "password_guessing#ftp": 1.0,
+    "password_guessing#http": 0.0,
+    "tcp_port_scan": 1.0,
+    "udp_dns_flood": 0.0,
+    "udp_port_probe": 0.0,
+    "xss_pattern": 0.5
+   },
+   "simulator_normal_flagged_by_profile": {
+    "normal_dns_lookups": 0.0,
+    "normal_file_transfer": 1.0,
+    "normal_iot_telemetry": 1.0,
+    "normal_long_session": 1.0,
+    "normal_web_browsing": 0.0
+   },
+   "validation_macro_J": 0.5158863730363616
+  },
+  "laptop_v2 + macro threshold (threshold-only control)": {
+   "threshold": -0.2441256521325006,
+   "validation_pooled": {
+    "n": 26899,
+    "tn": 8243,
+    "fp": 2100,
+    "fn": 3344,
+    "tp": 13212,
+    "fpr": 0.203,
+    "recall": 0.798,
+    "precision": 0.8629,
+    "f1": 0.8292,
+    "accuracy": 0.7976,
+    "roc_auc": 0.8709
+   },
+   "TON_IoT test split (normal + attacks)": {
+    "n": 154939,
+    "tn": 8094,
+    "fp": 1906,
+    "fn": 29024,
+    "tp": 115915,
+    "fpr": 0.1906,
+    "recall": 0.7998,
+    "precision": 0.9838,
+    "f1": 0.8823,
+    "accuracy": 0.8004,
+    "roc_auc": 0.8741,
+    "ms_per_flow": 0.065
+   },
+   "Laptop Wi-Fi normal, held-out time block": {
+    "n": 221,
+    "tn": 165,
+    "fp": 56,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.2534,
+    "recall": 0.0,
+    "ms_per_flow": 0.605
+   },
+   "Laptop Wi-Fi normal, other session (other day)": {
+    "n": 496,
+    "tn": 171,
+    "fp": 325,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.6552,
+    "recall": 0.0,
+    "ms_per_flow": 0.316
+   },
+   "Simulator normal, test sessions": {
+    "n": 119,
+    "tn": 115,
+    "fp": 4,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.0336,
+    "recall": 0.0,
+    "ms_per_flow": 1.04
+   },
+   "Simulator suspicious, test sessions": {
+    "n": 706,
+    "tn": 0,
+    "fp": 0,
+    "fn": 179,
+    "tp": 527,
+    "fpr": null,
+    "recall": 0.7465,
+    "ms_per_flow": 0.22
+   },
+   "Simulator mixed test sessions (normal + suspicious)": {
+    "n": 825,
+    "tn": 115,
+    "fp": 4,
+    "fn": 179,
+    "tp": 527,
+    "fpr": 0.0336,
+    "recall": 0.7465,
+    "precision": 0.9925,
+    "f1": 0.8521,
+    "accuracy": 0.7782,
+    "roc_auc": 0.8811,
+    "ms_per_flow": 0.188
+   },
+   "simulator_suspicious_detected_by_profile": {
+    "backdoor_callback": 1.0,
+    "ddos_multi_source": 0.0,
+    "dos_refused_flood": 1.0,
+    "http_request_flood": 0.0,
+    "injection_pattern": 0.05,
+    "large_upload": 1.0,
+    "password_guessing#ftp": 1.0,
+    "password_guessing#http": 1.0,
+    "tcp_port_scan": 1.0,
+    "udp_dns_flood": 0.0,
+    "udp_port_probe": 1.0,
+    "xss_pattern": 1.0
+   },
+   "simulator_normal_flagged_by_profile": {
+    "normal_dns_lookups": 0.0,
+    "normal_file_transfer": 1.0,
+    "normal_iot_telemetry": 0.0,
+    "normal_long_session": 1.0,
+    "normal_web_browsing": 0.0
+   },
+   "validation_macro_J": 0.5041941993024979
+  },
+  "laptop_v3": {
+   "threshold": -0.17420148916430966,
+   "validation_pooled": {
+    "n": 26899,
+    "tn": 9438,
+    "fp": 905,
+    "fn": 3165,
+    "tp": 13391,
+    "fpr": 0.0875,
+    "recall": 0.8088,
+    "precision": 0.9367,
+    "f1": 0.8681,
+    "accuracy": 0.8487,
+    "roc_auc": 0.9234
+   },
+   "TON_IoT test split (normal + attacks)": {
+    "n": 154939,
+    "tn": 9116,
+    "fp": 884,
+    "fn": 26796,
+    "tp": 118143,
+    "fpr": 0.0884,
+    "recall": 0.8151,
+    "precision": 0.9926,
+    "f1": 0.8951,
+    "accuracy": 0.8213,
+    "roc_auc": 0.9273,
+    "ms_per_flow": 0.063
+   },
+   "Laptop Wi-Fi normal, held-out time block": {
+    "n": 221,
+    "tn": 185,
+    "fp": 36,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.1629,
+    "recall": 0.0,
+    "ms_per_flow": 0.603
+   },
+   "Laptop Wi-Fi normal, other session (other day)": {
+    "n": 496,
+    "tn": 245,
+    "fp": 251,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.506,
+    "recall": 0.0,
+    "ms_per_flow": 0.314
+   },
+   "Simulator normal, test sessions": {
+    "n": 119,
+    "tn": 115,
+    "fp": 4,
+    "fn": 0,
+    "tp": 0,
+    "fpr": 0.0336,
+    "recall": 0.0,
+    "ms_per_flow": 1.041
+   },
+   "Simulator suspicious, test sessions": {
+    "n": 706,
+    "tn": 0,
+    "fp": 0,
+    "fn": 220,
+    "tp": 486,
+    "fpr": null,
+    "recall": 0.6884,
+    "ms_per_flow": 0.209
+   },
+   "Simulator mixed test sessions (normal + suspicious)": {
+    "n": 825,
+    "tn": 115,
+    "fp": 4,
+    "fn": 220,
+    "tp": 486,
+    "fpr": 0.0336,
+    "recall": 0.6884,
+    "precision": 0.9918,
+    "f1": 0.8127,
+    "accuracy": 0.7285,
+    "roc_auc": 0.9146,
+    "ms_per_flow": 0.194
+   },
+   "simulator_suspicious_detected_by_profile": {
+    "backdoor_callback": 1.0,
+    "ddos_multi_source": 0.0,
+    "dos_refused_flood": 1.0,
+    "http_request_flood": 0.0,
+    "injection_pattern": 0.05,
+    "large_upload": 1.0,
+    "password_guessing#ftp": 1.0,
+    "password_guessing#http": 1.0,
+    "tcp_port_scan": 1.0,
+    "udp_dns_flood": 0.0,
+    "udp_port_probe": 0.0,
+    "xss_pattern": 1.0
+   },
+   "simulator_normal_flagged_by_profile": {
+    "normal_dns_lookups": 0.0,
+    "normal_file_transfer": 1.0,
+    "normal_iot_telemetry": 0.0,
+    "normal_long_session": 1.0,
+    "normal_web_browsing": 0.0
+   },
+   "train_rows": {
+    "ton_normal": 30000,
+    "local_normal": 1178
+   },
+   "train_seconds": 124.3,
+   "steps": 3000,
+   "threshold_rule": "macro",
+   "validation_macro_J": 0.604559323124216
+  }
+ }
+}

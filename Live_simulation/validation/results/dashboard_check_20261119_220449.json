@@ -1,0 +1,174 @@
+{
+ "interface": "Loopback Pseudo-Interface 1",
+ "steps": [
+  {
+   "profile": "normal_file_transfer",
+   "run_status": "completed",
+   "flows": 3,
+   "before": {
+    "status": "ONLINE",
+    "realtime_alert": "LATEST ANOMALY: ANOMALY at 2026-11-19 21:56:38 (DR-Score 0.55)",
+    "active_alert": "31 ANOMALY DECISIONS",
+    "result": "ANOMALY DETECTED",
+    "stats": {
+     "normal": 248,
+     "anomaly": 31,
+     "simulated": 0,
+     "replay_normal": 0,
+     "replay_anomaly": 0
+    },
+    "latest_rows": [
+     [
+      "2026-11-19 21:56:38",
+      "ANOMALY",
+      "0.5464",
+      "Flow: 127.0.0.1:49293 <-> 127.0.0.1:49292 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ],
+     [
+      "2026-11-19 21:56:38",
+      "NORMAL",
+      "0.5134",
+      "Flow: 127.0.0.1:49298 <-> 127.0.0.1:49297 (Proto: 6) | Model=ANOMALY | Live=NORMAL"
+     ],
+     [
+      "2026-11-19 21:56:38",
+      "NORMAL",
+      "0.5127",
+      "Flow: 127.0.0.1:49298 <-> 127.0.0.1:49297 (Proto: 6) | Model=ANOMALY | Live=NORMAL"
+     ]
+    ]
+   },
+   "after_240s": {
+    "status": "ONLINE",
+    "realtime_alert": "LATEST ANOMALY: ANOMALY at 2026-11-19 22:00:44 (DR-Score 0.57)",
+    "active_alert": "1206 ANOMALY DECISIONS",
+    "result": "ANOMALY DETECTED",
+    "stats": {
+     "normal": 331,
+     "anomaly": 1208,
+     "simulated": 0,
+     "replay_normal": 0,
+     "replay_anomaly": 0
+    },
+    "latest_rows": [
+     [
+      "2026-11-19 22:00:45",
+      "ANOMALY",
+      "0.5868",
+      "Flow: 127.0.0.1:49293 <-> 127.0.0.1:49292 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ],
+     [
+      "2026-11-19 22:00:44",
+      "ANOMALY",
+      "0.5867",
+      "Flow: 127.0.0.1:49293 <-> 127.0.0.1:49292 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ],
+     [
+      "2026-11-19 22:00:44",
+      "ANOMALY",
+      "0.5682",
+      "Flow: 127.0.0.1:49298 <-> 127.0.0.1:49297 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ]
+    ]
+   },
+   "dashboard_rows_for_this_profile_in_last_100": 0,
+   "of_which_ANOMALY": 0,
+   "processed_so_far": 1561,
+   "arrived_so_far": 2187,
+   "lag_s": 73.0
+  },
+  {
+   "profile": "password_guessing",
+   "run_status": "completed",
+   "flows": 15,
+   "before": {
+    "status": "ONLINE",
+    "realtime_alert": "LATEST ANOMALY: ANOMALY at 2026-11-19 22:00:44 (DR-Score 0.57)",
+    "active_alert": "1206 ANOMALY DECISIONS",
+    "result": "ANOMALY DETECTED",
+    "stats": {
+     "normal": 331,
+     "anomaly": 1208,
+     "simulated": 0,
+     "replay_normal": 0,
+     "replay_anomaly": 0
+    },
+    "latest_rows": [
+     [
+      "2026-11-19 22:00:45",
+      "ANOMALY",
+      "0.5868",
+      "Flow: 127.0.0.1:49293 <-> 127.0.0.1:49292 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ],
+     [
+      "2026-11-19 22:00:44",
+      "ANOMALY",
+      "0.5867",
+      "Flow: 127.0.0.1:49293 <-> 127.0.0.1:49292 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ],
+     [
+      "2026-11-19 22:00:44",
+      "ANOMALY",
+      "0.5682",
+      "Flow: 127.0.0.1:49298 <-> 127.0.0.1:49297 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ]
+    ]
+   },
+   "after_240s": {
+    "status": "ONLINE",
+    "realtime_alert": "LATEST ANOMALY: ANOMALY at 2026-11-19 22:04:47 (DR-Score 0.60)",
+    "active_alert": "2114 ANOMALY DECISIONS",
+    "result": "ANOMALY DETECTED",
+    "stats": {
+     "normal": 496,
+     "anomaly": 2116,
+     "simulated": 0,
+     "replay_normal": 0,
+     "replay_anomaly": 0
+    },
+    "latest_rows": [
+     [
+      "2026-11-19 22:04:48",
+      "ANOMALY",
+      "0.5954",
+      "Flow: 127.0.0.1:49293 <-> 127.0.0.1:49292 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ],
+     [
+      "2026-11-19 22:04:47",
+      "ANOMALY",
+      "0.5954",
+      "Flow: 127.0.0.1:49293 <-> 127.0.0.1:49292 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ],
+     [
+      "2026-11-19 22:04:47",
+      "ANOMALY",
+      "0.5954",
+      "Flow: 127.0.0.1:49293 <-> 127.0.0.1:49292 (Proto: 6) | Model=ANOMALY | Live=ANOMALY"
+     ]
+    ]
+   },
+   "dashboard_rows_for_this_profile_in_last_100": 0,
+   "of_which_ANOMALY": 0,
+   "processed_so_far": 2701,
+   "arrived_so_far": 4060,
+   "lag_s": 165.9
+  }
+ ],
+ "controller_state_after_On": "ON",
+ "selected_interface": "Loopback Pseudo-Interface 1",
+ "t_on": 1795096538.5641308,
+ "idle_60s": {
+  "packets_arrived": 433,
+  "packets_processed": 288,
+  "arrival_pkts_per_s": 7.22,
+  "processed_pkts_per_s": 4.8,
+  "lag_s": 25.3
+ },
+ "overall": {
+  "seconds": 551.4,
+  "packets_arrived": 4062,
+  "packets_processed": 2706,
+  "processed_pkts_per_s": 4.91,
+  "arrival_pkts_per_s": 7.37
+ }
+}

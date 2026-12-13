@@ -1,0 +1,5 @@
+{
+ "env": "loopback",
+ "target": "127.0.0.1",
+ "profile": "mixed_demo"
+}

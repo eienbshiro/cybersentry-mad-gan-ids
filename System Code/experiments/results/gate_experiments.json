@@ -1,0 +1,227 @@
+{
+  "rules": {
+    "threshold": -0.12579065383829247,
+    "min_packets_to_alert_current_gate": 8,
+    "source_min_anomalous_flows": 10
+  },
+  "records_by_total_packets": {
+    "backdoor": {
+      "n": 17946,
+      "share_lt_5_pkts": 0.9918,
+      "share_lt_8_pkts": 0.9918,
+      "median_pkts": 2.0
+    },
+    "ddos": {
+      "n": 17994,
+      "share_lt_5_pkts": 0.7963,
+      "share_lt_8_pkts": 0.9225,
+      "median_pkts": 3.0
+    },
+    "dos": {
+      "n": 18038,
+      "share_lt_5_pkts": 0.8684,
+      "share_lt_8_pkts": 0.9015,
+      "median_pkts": 2.0
+    },
+    "injection": {
+      "n": 18064,
+      "share_lt_5_pkts": 0.0628,
+      "share_lt_8_pkts": 0.1432,
+      "median_pkts": 11.0
+    },
+    "mitm": {
+      "n": 956,
+      "share_lt_5_pkts": 0.4801,
+      "share_lt_8_pkts": 0.569,
+      "median_pkts": 6.0
+    },
+    "normal": {
+      "n": 10000,
+      "share_lt_5_pkts": 0.7543,
+      "share_lt_8_pkts": 0.7638,
+      "median_pkts": 2.0
+    },
+    "password": {
+      "n": 17990,
+      "share_lt_5_pkts": 0.2489,
+      "share_lt_8_pkts": 0.2493,
+      "median_pkts": 10.0
+    },
+    "ransomware": {
+      "n": 18009,
+      "share_lt_5_pkts": 1.0,
+      "share_lt_8_pkts": 1.0,
+      "median_pkts": 1.0
+    },
+    "scanning": {
+      "n": 17969,
+      "share_lt_5_pkts": 0.9964,
+      "share_lt_8_pkts": 0.9972,
+      "median_pkts": 1.0
+    },
+    "xss": {
+      "n": 17973,
+      "share_lt_5_pkts": 0.7298,
+      "share_lt_8_pkts": 0.7575,
+      "median_pkts": 1.0
+    }
+  },
+  "labelled_TON_test": {
+    "S1_finished_flow_trained_threshold": {
+      "overall": {
+        "tn": 9455,
+        "fp": 545,
+        "fn": 5366,
+        "tp": 139573,
+        "accuracy": 0.9618,
+        "precision": 0.9961,
+        "recall": 0.963,
+        "f1": 0.9793,
+        "fpr": 0.0545
+      },
+      "per_type_flagged": {
+        "backdoor": 0.9996,
+        "ddos": 0.8264,
+        "dos": 0.9217,
+        "injection": 0.9957,
+        "mitm": 0.7176,
+        "normal": 0.0545,
+        "password": 0.9941,
+        "ransomware": 0.9946,
+        "scanning": 0.9973,
+        "xss": 0.9877
+      }
+    },
+    "S2_plus_5_packet_minimum": {
+      "overall": {
+        "tn": 9664,
+        "fp": 336,
+        "fn": 103436,
+        "tp": 41503,
+        "accuracy": 0.3302,
+        "precision": 0.992,
+        "recall": 0.2863,
+        "f1": 0.4444,
+        "fpr": 0.0336
+      },
+      "per_type_flagged": {
+        "backdoor": 0.0082,
+        "ddos": 0.2037,
+        "dos": 0.1019,
+        "injection": 0.9372,
+        "mitm": 0.5126,
+        "normal": 0.0336,
+        "password": 0.7511,
+        "ransomware": 0.0,
+        "scanning": 0.0036,
+        "xss": 0.2702
+      }
+    },
+    "S3_current_gate_reach_upper_bound": {
+      "overall": {
+        "tn": 9683,
+        "fp": 317,
+        "fn": 108350,
+        "tp": 36589,
+        "accuracy": 0.2986,
+        "precision": 0.9914,
+        "recall": 0.2524,
+        "f1": 0.4024,
+        "fpr": 0.0317
+      },
+      "per_type_flagged": {
+        "backdoor": 0.0082,
+        "ddos": 0.0775,
+        "dos": 0.0689,
+        "injection": 0.8568,
+        "mitm": 0.431,
+        "normal": 0.0317,
+        "password": 0.7507,
+        "ransomware": 0.0,
+        "scanning": 0.0028,
+        "xss": 0.2425
+      }
+    },
+    "S4_calibration_clean_normal_warmup": {
+      "live_threshold_median": -0.12579065383829247,
+      "recall_median": 0.963,
+      "recall_p5_p95": [
+        0.7796,
+        0.963
+      ],
+      "fpr_median": 0.0545,
+      "fpr_p5_p95": [
+        0.0184,
+        0.0545
+      ]
+    },
+    "S4_calibration_mixed_stream_warmup": {
+      "live_threshold_median": 0.1082344726215012,
+      "recall_median": 0.0607,
+      "recall_p5_p95": [
+        0.0126,
+        0.0934
+      ],
+      "fpr_median": 0.0058,
+      "fpr_p5_p95": [
+        0.0027,
+        0.0091
+      ]
+    },
+    "S5_per_source_aggregation": {
+      "sources": 49,
+      "attacker_sources": 19,
+      "sources_with_both_normal_and_attack_rows": 8,
+      ">=10_anomalous_flows": {
+        "tn": 25,
+        "fp": 5,
+        "fn": 5,
+        "tp": 14,
+        "accuracy": 0.7959,
+        "precision": 0.7368,
+        "recall": 0.7368,
+        "f1": 0.7368,
+        "fpr": 0.1667
+      },
+      "any_single_anomalous_flow": {
+        "tn": 12,
+        "fp": 18,
+        "fn": 0,
+        "tp": 19,
+        "accuracy": 0.6327,
+        "precision": 0.5135,
+        "recall": 1.0,
+        "f1": 0.6786,
+        "fpr": 0.6
+      },
+      "alerts_raised": {
+        "per_source": 19,
+        "per_flow": 140118
+      }
+    }
+  },
+  "live_unlabelled": {
+    "live_features_2026-11-18_60s.json:app_rows": {
+      "n": 1061,
+      "trained_threshold_flagged": 1.0,
+      "current_gate_live_threshold": 0.15382680968595208,
+      "current_gate_score_above_live_threshold": 0.0611,
+      "note": "app_rows carry no flow key, so the 4-of-5 vote cannot be replayed exactly; this is the share of post-calibration scoring events that would cast an anomalous vote"
+    },
+    "live_features_2026-11-18_60s.json:final_rows": {
+      "n": 45,
+      "trained_threshold_flagged": 1.0
+    },
+    "live_features_2026-11-19_after_extraction_fix_60s.json:app_rows": {
+      "n": 525,
+      "trained_threshold_flagged": 0.9962,
+      "current_gate_live_threshold": 0.1802998924345604,
+      "current_gate_score_above_live_threshold": 0.0,
+      "note": "app_rows carry no flow key, so the 4-of-5 vote cannot be replayed exactly; this is the share of post-calibration scoring events that would cast an anomalous vote"
+    },
+    "live_features_2026-11-19_after_extraction_fix_60s.json:final_rows": {
+      "n": 21,
+      "trained_threshold_flagged": 1.0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "interface": "Wi-Fi",
+ "started": "2026-11-20T10:14:09",
+ "ended": "2026-11-20T10:59:09",
+ "minutes": 45.0,
+ "flows": 1504,
+ "tracker_stats": {
+  "packets": 36536,
+  "flows_created": 1504,
+  "finished_rst": 170,
+  "finished_fin": 43,
+  "finished_idle": 1243,
+  "finished_active_timeout": 41,
+  "finished_reused": 0,
+  "finished_flush": 7,
+  "evicted_table_full": 0
+ },
+ "stored": "flow metadata only: no payloads, no IP addresses",
+ "tracker_settings": {
+  "tcp_idle": 10.0,
+  "udp_idle": 10.0,
+  "icmp_idle": 5.0,
+  "fin_grace": 1.0,
+  "active_timeout": 120.0
+ },
+ "session": "20261120_101409",
+ "file": "laptop_normal_flows_20261120_101409.csv"
+}

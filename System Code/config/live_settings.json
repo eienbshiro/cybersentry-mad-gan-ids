@@ -1,0 +1,22 @@
+{
+  "comment": "Live monitoring settings. pipeline: v2 (redesigned) or v1 (original). model: original or experimental. Environment variables CYBERSENTRY_LIVE_PIPELINE / CYBERSENTRY_MODEL override these.",
+  "pipeline": "v2",
+  "model": "original",
+  "models": {
+    "original": "model",
+    "experimental": "model_experimental/laptop_v3",
+    "laptop_v1": "model_experimental/laptop_v1",
+    "laptop_v2": "model_experimental/laptop_v2",
+    "laptop_v3": "model_experimental/laptop_v3"
+  },
+  "v2": {
+    "tcp_idle_s": 10.0,
+    "udp_idle_s": 10.0,
+    "icmp_idle_s": 5.0,
+    "fin_grace_s": 1.0,
+    "active_timeout_s": 120.0,
+    "alert_window_s": 60.0,
+    "alert_min_flows": 3,
+    "alert_volume_bytes": 1000000
+  }
+}

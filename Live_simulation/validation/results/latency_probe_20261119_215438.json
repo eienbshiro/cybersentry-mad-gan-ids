@@ -1,0 +1,371 @@
+{
+ "timeline_10s": [
+  {
+   "t_s": 0,
+   "phase": "after",
+   "arrived": 8,
+   "finished": 8,
+   "backlog_packets": 0,
+   "lag_s": 0.7
+  },
+  {
+   "t_s": 10,
+   "phase": "idle",
+   "arrived": 80,
+   "finished": 53,
+   "backlog_packets": 27,
+   "lag_s": 4.5
+  },
+  {
+   "t_s": 20,
+   "phase": "idle",
+   "arrived": 142,
+   "finished": 105,
+   "backlog_packets": 37,
+   "lag_s": 7.6
+  },
+  {
+   "t_s": 30,
+   "phase": "idle",
+   "arrived": 194,
+   "finished": 158,
+   "backlog_packets": 36,
+   "lag_s": 6.9
+  },
+  {
+   "t_s": 40,
+   "phase": "idle",
+   "arrived": 245,
+   "finished": 211,
+   "backlog_packets": 34,
+   "lag_s": 6.6
+  },
+  {
+   "t_s": 50,
+   "phase": "idle",
+   "arrived": 315,
+   "finished": 264,
+   "backlog_packets": 51,
+   "lag_s": 6.7
+  },
+  {
+   "t_s": 60,
+   "phase": "idle",
+   "arrived": 381,
+   "finished": 317,
+   "backlog_packets": 64,
+   "lag_s": 9.9
+  },
+  {
+   "t_s": 70,
+   "phase": "low: web browsing",
+   "arrived": 586,
+   "finished": 369,
+   "backlog_packets": 217,
+   "lag_s": 14.2
+  },
+  {
+   "t_s": 80,
+   "phase": "high: port scan",
+   "arrived": 1636,
+   "finished": 431,
+   "backlog_packets": 1205,
+   "lag_s": 17.6
+  },
+  {
+   "t_s": 90,
+   "phase": "recovery",
+   "arrived": 1875,
+   "finished": 496,
+   "backlog_packets": 1379,
+   "lag_s": 23.3
+  },
+  {
+   "t_s": 100,
+   "phase": "recovery",
+   "arrived": 1924,
+   "finished": 557,
+   "backlog_packets": 1367,
+   "lag_s": 32.0
+  },
+  {
+   "t_s": 110,
+   "phase": "recovery",
+   "arrived": 2013,
+   "finished": 621,
+   "backlog_packets": 1392,
+   "lag_s": 38.7
+  },
+  {
+   "t_s": 120,
+   "phase": "recovery",
+   "arrived": 2114,
+   "finished": 698,
+   "backlog_packets": 1416,
+   "lag_s": 48.4
+  },
+  {
+   "t_s": 130,
+   "phase": "recovery",
+   "arrived": 2199,
+   "finished": 774,
+   "backlog_packets": 1425,
+   "lag_s": 58.2
+  },
+  {
+   "t_s": 140,
+   "phase": "recovery",
+   "arrived": 2360,
+   "finished": 850,
+   "backlog_packets": 1510,
+   "lag_s": 68.0
+  },
+  {
+   "t_s": 150,
+   "phase": "recovery",
+   "arrived": 2409,
+   "finished": 927,
+   "backlog_packets": 1482,
+   "lag_s": 77.8
+  },
+  {
+   "t_s": 160,
+   "phase": "recovery",
+   "arrived": 2490,
+   "finished": 999,
+   "backlog_packets": 1491,
+   "lag_s": 87.7
+  },
+  {
+   "t_s": 170,
+   "phase": "recovery",
+   "arrived": 2609,
+   "finished": 1071,
+   "backlog_packets": 1538,
+   "lag_s": 97.5
+  },
+  {
+   "t_s": 180,
+   "phase": "recovery",
+   "arrived": 2672,
+   "finished": 1147,
+   "backlog_packets": 1525,
+   "lag_s": 107.3
+  },
+  {
+   "t_s": 190,
+   "phase": "recovery",
+   "arrived": 2807,
+   "finished": 1223,
+   "backlog_packets": 1584,
+   "lag_s": 117.1
+  },
+  {
+   "t_s": 200,
+   "phase": "recovery",
+   "arrived": 2922,
+   "finished": 1300,
+   "backlog_packets": 1622,
+   "lag_s": 126.9
+  },
+  {
+   "t_s": 210,
+   "phase": "recovery",
+   "arrived": 2979,
+   "finished": 1377,
+   "backlog_packets": 1602,
+   "lag_s": 136.7
+  },
+  {
+   "t_s": 220,
+   "phase": "recovery",
+   "arrived": 3030,
+   "finished": 1619,
+   "backlog_packets": 1411,
+   "lag_s": 140.7
+  },
+  {
+   "t_s": 230,
+   "phase": "after",
+   "arrived": 3090,
+   "finished": 1858,
+   "backlog_packets": 1232,
+   "lag_s": 141.7
+  }
+ ],
+ "stage_counts": {
+  "captured_on_adapter (independent)": 3090,
+  "entered CyberSentry packet_callback": 1858,
+  "flow extraction": 1858,
+  "passed 5-packet minimum -> MAD-GAN inference": 1180,
+  "live gate": 1180,
+  "data_store rows written (dashboard source)": 1180
+ },
+ "event_integrity": {
+  "packets never submitted to inference (flow < 5 packets so far)": 678,
+  "rows retained in data_store.logs at end (cap 100)": 100,
+  "rows processed but overwritten in data_store.logs": 1080,
+  "data_store.stats totals (never overwritten)": {
+   "normal": 1008,
+   "anomaly": 172,
+   "simulated": 0,
+   "replay_normal": 0,
+   "replay_anomaly": 0
+  },
+  "packets captured but not handled when monitoring stopped": 1232
+ },
+ "phases": {
+  "idle": {
+   "seconds": 60.0,
+   "packets_arrived": 373,
+   "arrival_pkts_per_s": 6.22,
+   "handled_packets_captured_in_phase": 373,
+   "end_to_end_latency_s": {
+    "n": 373,
+    "mean": 7.316,
+    "p50": 6.972,
+    "p95": 13.487,
+    "max": 14.099
+   },
+   "queue_wait_s": {
+    "n": 373,
+    "mean": 7.124,
+    "p50": 6.773,
+    "p95": 13.279,
+    "max": 13.917
+   }
+  },
+  "low: web browsing": {
+   "seconds": 11.3,
+   "packets_arrived": 228,
+   "arrival_pkts_per_s": 20.21,
+   "handled_packets_captured_in_phase": 228,
+   "end_to_end_latency_s": {
+    "n": 228,
+    "mean": 24.309,
+    "p50": 23.41,
+    "p95": 36.004,
+    "max": 37.194
+   },
+   "queue_wait_s": {
+    "n": 228,
+    "mean": 24.151,
+    "p50": 23.228,
+    "p95": 35.817,
+    "max": 37.006
+   }
+  },
+  "high: HTTP flood": {
+   "seconds": 2.0,
+   "packets_arrived": 790,
+   "arrival_pkts_per_s": 389.77,
+   "handled_packets_captured_in_phase": 790,
+   "end_to_end_latency_s": {
+    "n": 790,
+    "mean": 88.417,
+    "p50": 88.669,
+    "p95": 134.267,
+    "max": 140.081
+   },
+   "queue_wait_s": {
+    "n": 790,
+    "mean": 88.284,
+    "p50": 88.48,
+    "p95": 134.082,
+    "max": 139.888
+   }
+  },
+  "high: port scan": {
+   "seconds": 13.0,
+   "packets_arrived": 452,
+   "arrival_pkts_per_s": 34.67,
+   "handled_packets_captured_in_phase": 452,
+   "end_to_end_latency_s": {
+    "n": 452,
+    "mean": 140.011,
+    "p50": 139.977,
+    "p95": 140.732,
+    "max": 141.124
+   },
+   "queue_wait_s": {
+    "n": 452,
+    "mean": 139.984,
+    "p50": 139.967,
+    "p95": 140.72,
+    "max": 140.979
+   }
+  },
+  "recovery": {
+   "seconds": 140.4,
+   "packets_arrived": 1228,
+   "arrival_pkts_per_s": 8.75,
+   "handled_packets_captured_in_phase": 7,
+   "end_to_end_latency_s": {
+    "n": 7,
+    "mean": 139.142,
+    "p50": 139.177,
+    "p95": 139.599,
+    "max": 139.782
+   },
+   "queue_wait_s": {
+    "n": 7,
+    "mean": 138.981,
+    "p50": 138.989,
+    "p95": 139.414,
+    "max": 139.6
+   }
+  }
+ },
+ "per_packet_cost_s": {
+  "scored_packets_total": {
+   "n": 1180,
+   "mean": 0.192,
+   "p50": 0.189,
+   "p95": 0.207,
+   "max": 0.667
+  },
+  "unscored_packets_total": {
+   "n": 678,
+   "mean": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "max": 0.001
+  },
+  "extraction": {
+   "n": 1858,
+   "mean": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "max": 0.001
+  },
+  "inference": {
+   "n": 1180,
+   "mean": 0.191,
+   "p50": 0.189,
+   "p95": 0.207,
+   "max": 0.667
+  },
+  "gate": {
+   "n": 1180,
+   "mean": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "max": 0.0
+  },
+  "store": {
+   "n": 1180,
+   "mean": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "max": 0.0
+  }
+ },
+ "share_of_packets_scored": 0.635,
+ "max_sustainable_pkts_per_s_if_all_scored": 5.22,
+ "totals": {
+  "arrived": 3090,
+  "handled": 1858,
+  "arrived_not_handled": 1232
+ },
+ "recovered_after_s": 140.36237263679504
+}

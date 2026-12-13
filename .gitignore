@@ -1,0 +1,42 @@
+# ---- Secrets and personal data: never commit -------------------------------------------------
+# Local account store (salted password hashes) and the legacy single-account file
+System Code/config/auth.json
+System Code/config/accounts.json
+System Code/config/*.tmp
+# Live capture logs (IP addresses and traffic from this computer's network)
+System Code/data/live_logs/
+data/live_log.csv
+Live_simulation/logs/
+
+# ---- Environments and build outputs ----------------------------------------------------------
+.venv/
+venv/
+Live_simulation/build/
+Live_simulation/dist/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# ---- Large data and research artefacts kept out of the repository ----------------------------
+# TON_IoT dataset: data/train_test_network(in).csv is included (about 30 MB)
+*.csv.gz
+# 11 MB per-record predictions (the verified summary ton_iot_evaluation.json is kept)
+System Code/data/evaluation/ton_iot_test_predictions.csv
+# Experimental retrained models (the default "original" model in System Code/model is included)
+System Code/model_experimental/
+# Earlier model copies and investigation / evidence folders from development
+CyberSentry_Baseline/
+CyberSentry_MADGAN/
+anomaly_type_evidence/
+attack_classification_investigation/
+audio_notification_evidence/
+stage1_category_evidence/
+ui_polish_evidence/
+
+# ---- Generated reports ------------------------------------------------------------------------
+*.pdf
+!Manuscript/*.pdf
+CyberSentry_Report_*.csv
+# Stray runtime console logs
+System Code/frontend/ids_log.txt

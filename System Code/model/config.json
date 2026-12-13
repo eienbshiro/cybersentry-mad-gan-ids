@@ -1,0 +1,52 @@
+{
+    "version": "1.0.0",
+    "environment": {
+        "python_version": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+        "tensorflow_version": "2.20.0",
+        "sklearn_version": "1.6.1",
+        "joblib_version": "1.6.0"
+    },
+    "data_schema": {
+        "features_count": 18,
+        "feature_names": [
+            "src_port",
+            "dst_port",
+            "proto",
+            "duration",
+            "src_bytes",
+            "dst_bytes",
+            "src_pkts",
+            "src_ip_bytes",
+            "dst_pkts",
+            "dst_ip_bytes",
+            "total_bytes",
+            "total_pkts",
+            "byte_rate",
+            "pkt_rate",
+            "avg_src_pkt_size",
+            "avg_dst_pkt_size",
+            "src_dst_byte_ratio",
+            "src_dst_pkt_ratio"
+        ],
+        "latent_dim": 128
+    },
+    "model_parameters": {
+        "isolation_forest": {
+            "n_estimators": 1000,
+            "contamination": 0.02,
+            "random_state": 42
+        },
+        "threshold": -0.12579065383829247,
+        "seed": 42
+    },
+    "scoring_pipeline": [
+        "feature_scaling",
+        "encoder_mapping",
+        "generator_reconstruction",
+        "reconstruction_mse",
+        "reconstruction_error_scaling",
+        "isolation_forest",
+        "threshold"
+    ],
+    "isolation_forest_input": "reconstruction_error_only"
+}

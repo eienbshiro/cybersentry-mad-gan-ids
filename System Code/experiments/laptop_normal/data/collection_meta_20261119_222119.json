@@ -1,0 +1,11 @@
+﻿{
+    "minutes_completed_approx":  11.3,
+    "minutes_planned":  60,
+    "started":  "2026-11-19T22:21:19",
+    "stored":  "flow metadata only: no payloads, no IP addresses",
+    "note":  "Process was terminated externally after ~11 min (session ended); rows written before that are complete. Flows still open at termination were not written.",
+    "interface":  "Wi-Fi",
+    "session":  "20261119_222119",
+    "flows":  474,
+    "file":  "laptop_normal_flows_20261119_222119.csv"
+}

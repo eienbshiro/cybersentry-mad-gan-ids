@@ -1,0 +1,3297 @@
+{
+ "source": "TON_IoT Replay",
+ "dataset_path": "data\\train_test_network(in).csv",
+ "dataset_sha256": "5d1cd89966e62d0ddf5673e849b916d5e5ddb85af4135d8218602b005ac554c8",
+ "split": "TEST (20% of normal + 90% of attacks, SEED=42), verified against feature_scaler.pkl",
+ "split_check": {
+  "max_relative_mean_diff": 0.0,
+  "max_scale_ratio_diff": 0.0
+ },
+ "seed": 2026,
+ "segments": [
+  {
+   "segment": "Normal traffic",
+   "type": "normal",
+   "count": 60
+  },
+  {
+   "segment": "Scanning",
+   "type": "scanning",
+   "count": 40
+  },
+  {
+   "segment": "DDoS",
+   "type": "ddos",
+   "count": 40
+  },
+  {
+   "segment": "Normal traffic",
+   "type": "normal",
+   "count": 30
+  },
+  {
+   "segment": "DoS",
+   "type": "dos",
+   "count": 40
+  },
+  {
+   "segment": "Password attack",
+   "type": "password",
+   "count": 40
+  },
+  {
+   "segment": "Injection",
+   "type": "injection",
+   "count": 40
+  },
+  {
+   "segment": "XSS",
+   "type": "xss",
+   "count": 40
+  },
+  {
+   "segment": "Backdoor",
+   "type": "backdoor",
+   "count": 30
+  },
+  {
+   "segment": "Ransomware",
+   "type": "ransomware",
+   "count": 30
+  },
+  {
+   "segment": "Man-in-the-middle",
+   "type": "mitm",
+   "count": 20
+  },
+  {
+   "segment": "Normal traffic",
+   "type": "normal",
+   "count": 50
+  }
+ ],
+ "n_records": 460,
+ "built_at": "2026-12-10T16:36:01",
+ "rows": [
+  {
+   "seq": 1,
+   "segment": "Normal traffic",
+   "row_index": 89987,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 2,
+   "segment": "Normal traffic",
+   "row_index": 113038,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 3,
+   "segment": "Normal traffic",
+   "row_index": 94520,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 4,
+   "segment": "Normal traffic",
+   "row_index": 89387,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 5,
+   "segment": "Normal traffic",
+   "row_index": 97873,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 6,
+   "segment": "Normal traffic",
+   "row_index": 95981,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 7,
+   "segment": "Normal traffic",
+   "row_index": 95111,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 8,
+   "segment": "Normal traffic",
+   "row_index": 112902,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 9,
+   "segment": "Normal traffic",
+   "row_index": 114022,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 10,
+   "segment": "Normal traffic",
+   "row_index": 130520,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 11,
+   "segment": "Normal traffic",
+   "row_index": 104410,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 12,
+   "segment": "Normal traffic",
+   "row_index": 85657,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 13,
+   "segment": "Normal traffic",
+   "row_index": 110790,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 14,
+   "segment": "Normal traffic",
+   "row_index": 99226,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 15,
+   "segment": "Normal traffic",
+   "row_index": 117240,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 16,
+   "segment": "Normal traffic",
+   "row_index": 104386,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 17,
+   "segment": "Normal traffic",
+   "row_index": 85088,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 18,
+   "segment": "Normal traffic",
+   "row_index": 107495,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 19,
+   "segment": "Normal traffic",
+   "row_index": 89384,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 20,
+   "segment": "Normal traffic",
+   "row_index": 104028,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 21,
+   "segment": "Normal traffic",
+   "row_index": 88965,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 22,
+   "segment": "Normal traffic",
+   "row_index": 129123,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 23,
+   "segment": "Normal traffic",
+   "row_index": 112580,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 24,
+   "segment": "Normal traffic",
+   "row_index": 103428,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 25,
+   "segment": "Normal traffic",
+   "row_index": 99166,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 26,
+   "segment": "Normal traffic",
+   "row_index": 106904,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 27,
+   "segment": "Normal traffic",
+   "row_index": 94926,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 28,
+   "segment": "Normal traffic",
+   "row_index": 122284,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 29,
+   "segment": "Normal traffic",
+   "row_index": 116907,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 30,
+   "segment": "Normal traffic",
+   "row_index": 92423,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 31,
+   "segment": "Normal traffic",
+   "row_index": 99401,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 32,
+   "segment": "Normal traffic",
+   "row_index": 123761,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 33,
+   "segment": "Normal traffic",
+   "row_index": 97305,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 34,
+   "segment": "Normal traffic",
+   "row_index": 112718,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 35,
+   "segment": "Normal traffic",
+   "row_index": 98681,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 36,
+   "segment": "Normal traffic",
+   "row_index": 82360,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 37,
+   "segment": "Normal traffic",
+   "row_index": 120297,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 38,
+   "segment": "Normal traffic",
+   "row_index": 89935,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 39,
+   "segment": "Normal traffic",
+   "row_index": 113952,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 40,
+   "segment": "Normal traffic",
+   "row_index": 123887,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 41,
+   "segment": "Normal traffic",
+   "row_index": 126032,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 42,
+   "segment": "Normal traffic",
+   "row_index": 123447,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 43,
+   "segment": "Normal traffic",
+   "row_index": 81751,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 44,
+   "segment": "Normal traffic",
+   "row_index": 86025,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 45,
+   "segment": "Normal traffic",
+   "row_index": 95858,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 46,
+   "segment": "Normal traffic",
+   "row_index": 118466,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 47,
+   "segment": "Normal traffic",
+   "row_index": 111135,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 48,
+   "segment": "Normal traffic",
+   "row_index": 88431,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 49,
+   "segment": "Normal traffic",
+   "row_index": 122586,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 50,
+   "segment": "Normal traffic",
+   "row_index": 126767,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 51,
+   "segment": "Normal traffic",
+   "row_index": 113424,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 52,
+   "segment": "Normal traffic",
+   "row_index": 122456,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 53,
+   "segment": "Normal traffic",
+   "row_index": 113612,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 54,
+   "segment": "Normal traffic",
+   "row_index": 87046,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 55,
+   "segment": "Normal traffic",
+   "row_index": 102500,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 56,
+   "segment": "Normal traffic",
+   "row_index": 90874,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 57,
+   "segment": "Normal traffic",
+   "row_index": 130992,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 58,
+   "segment": "Normal traffic",
+   "row_index": 105017,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 59,
+   "segment": "Normal traffic",
+   "row_index": 116069,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 60,
+   "segment": "Normal traffic",
+   "row_index": 102800,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 61,
+   "segment": "Scanning",
+   "row_index": 188476,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 62,
+   "segment": "Scanning",
+   "row_index": 188801,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 63,
+   "segment": "Scanning",
+   "row_index": 185740,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 64,
+   "segment": "Scanning",
+   "row_index": 177518,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 65,
+   "segment": "Scanning",
+   "row_index": 177076,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 66,
+   "segment": "Scanning",
+   "row_index": 177284,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 67,
+   "segment": "Scanning",
+   "row_index": 172895,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 68,
+   "segment": "Scanning",
+   "row_index": 185598,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 69,
+   "segment": "Scanning",
+   "row_index": 189956,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 70,
+   "segment": "Scanning",
+   "row_index": 182337,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 71,
+   "segment": "Scanning",
+   "row_index": 180978,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 72,
+   "segment": "Scanning",
+   "row_index": 174512,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 73,
+   "segment": "Scanning",
+   "row_index": 183142,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 74,
+   "segment": "Scanning",
+   "row_index": 190198,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 75,
+   "segment": "Scanning",
+   "row_index": 176142,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 76,
+   "segment": "Scanning",
+   "row_index": 189980,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 77,
+   "segment": "Scanning",
+   "row_index": 190243,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 78,
+   "segment": "Scanning",
+   "row_index": 181412,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 79,
+   "segment": "Scanning",
+   "row_index": 185527,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 80,
+   "segment": "Scanning",
+   "row_index": 185021,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 81,
+   "segment": "Scanning",
+   "row_index": 178611,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 82,
+   "segment": "Scanning",
+   "row_index": 186502,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 83,
+   "segment": "Scanning",
+   "row_index": 176434,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 84,
+   "segment": "Scanning",
+   "row_index": 172209,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 85,
+   "segment": "Scanning",
+   "row_index": 178056,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 86,
+   "segment": "Scanning",
+   "row_index": 190803,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 87,
+   "segment": "Scanning",
+   "row_index": 174824,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 88,
+   "segment": "Scanning",
+   "row_index": 176980,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 89,
+   "segment": "Scanning",
+   "row_index": 173128,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 90,
+   "segment": "Scanning",
+   "row_index": 186874,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 91,
+   "segment": "Scanning",
+   "row_index": 171788,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 92,
+   "segment": "Scanning",
+   "row_index": 183435,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 93,
+   "segment": "Scanning",
+   "row_index": 174221,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 94,
+   "segment": "Scanning",
+   "row_index": 178163,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 95,
+   "segment": "Scanning",
+   "row_index": 181368,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 96,
+   "segment": "Scanning",
+   "row_index": 179338,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 97,
+   "segment": "Scanning",
+   "row_index": 186047,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 98,
+   "segment": "Scanning",
+   "row_index": 189103,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 99,
+   "segment": "Scanning",
+   "row_index": 171510,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 100,
+   "segment": "Scanning",
+   "row_index": 179870,
+   "type": "scanning",
+   "label": 1
+  },
+  {
+   "seq": 101,
+   "segment": "DDoS",
+   "row_index": 32112,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 102,
+   "segment": "DDoS",
+   "row_index": 22676,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 103,
+   "segment": "DDoS",
+   "row_index": 33348,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 104,
+   "segment": "DDoS",
+   "row_index": 22573,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 105,
+   "segment": "DDoS",
+   "row_index": 21368,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 106,
+   "segment": "DDoS",
+   "row_index": 32542,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 107,
+   "segment": "DDoS",
+   "row_index": 29491,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 108,
+   "segment": "DDoS",
+   "row_index": 37121,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 109,
+   "segment": "DDoS",
+   "row_index": 31959,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 110,
+   "segment": "DDoS",
+   "row_index": 35318,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 111,
+   "segment": "DDoS",
+   "row_index": 26709,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 112,
+   "segment": "DDoS",
+   "row_index": 26444,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 113,
+   "segment": "DDoS",
+   "row_index": 28457,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 114,
+   "segment": "DDoS",
+   "row_index": 32279,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 115,
+   "segment": "DDoS",
+   "row_index": 20616,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 116,
+   "segment": "DDoS",
+   "row_index": 25699,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 117,
+   "segment": "DDoS",
+   "row_index": 25620,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 118,
+   "segment": "DDoS",
+   "row_index": 31250,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 119,
+   "segment": "DDoS",
+   "row_index": 22910,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 120,
+   "segment": "DDoS",
+   "row_index": 33097,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 121,
+   "segment": "DDoS",
+   "row_index": 36356,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 122,
+   "segment": "DDoS",
+   "row_index": 22703,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 123,
+   "segment": "DDoS",
+   "row_index": 27239,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 124,
+   "segment": "DDoS",
+   "row_index": 35743,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 125,
+   "segment": "DDoS",
+   "row_index": 31807,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 126,
+   "segment": "DDoS",
+   "row_index": 26700,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 127,
+   "segment": "DDoS",
+   "row_index": 36256,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 128,
+   "segment": "DDoS",
+   "row_index": 34638,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 129,
+   "segment": "DDoS",
+   "row_index": 28471,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 130,
+   "segment": "DDoS",
+   "row_index": 20666,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 131,
+   "segment": "DDoS",
+   "row_index": 28072,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 132,
+   "segment": "DDoS",
+   "row_index": 38529,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 133,
+   "segment": "DDoS",
+   "row_index": 35296,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 134,
+   "segment": "DDoS",
+   "row_index": 26784,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 135,
+   "segment": "DDoS",
+   "row_index": 29450,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 136,
+   "segment": "DDoS",
+   "row_index": 21699,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 137,
+   "segment": "DDoS",
+   "row_index": 31998,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 138,
+   "segment": "DDoS",
+   "row_index": 24674,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 139,
+   "segment": "DDoS",
+   "row_index": 38881,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 140,
+   "segment": "DDoS",
+   "row_index": 31099,
+   "type": "ddos",
+   "label": 1
+  },
+  {
+   "seq": 141,
+   "segment": "Normal traffic",
+   "row_index": 86828,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 142,
+   "segment": "Normal traffic",
+   "row_index": 98641,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 143,
+   "segment": "Normal traffic",
+   "row_index": 115633,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 144,
+   "segment": "Normal traffic",
+   "row_index": 110351,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 145,
+   "segment": "Normal traffic",
+   "row_index": 119146,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 146,
+   "segment": "Normal traffic",
+   "row_index": 113720,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 147,
+   "segment": "Normal traffic",
+   "row_index": 98121,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 148,
+   "segment": "Normal traffic",
+   "row_index": 83323,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 149,
+   "segment": "Normal traffic",
+   "row_index": 99521,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 150,
+   "segment": "Normal traffic",
+   "row_index": 95015,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 151,
+   "segment": "Normal traffic",
+   "row_index": 107449,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 152,
+   "segment": "Normal traffic",
+   "row_index": 84044,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 153,
+   "segment": "Normal traffic",
+   "row_index": 86164,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 154,
+   "segment": "Normal traffic",
+   "row_index": 94350,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 155,
+   "segment": "Normal traffic",
+   "row_index": 111173,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 156,
+   "segment": "Normal traffic",
+   "row_index": 86183,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 157,
+   "segment": "Normal traffic",
+   "row_index": 91885,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 158,
+   "segment": "Normal traffic",
+   "row_index": 93191,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 159,
+   "segment": "Normal traffic",
+   "row_index": 129042,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 160,
+   "segment": "Normal traffic",
+   "row_index": 98957,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 161,
+   "segment": "Normal traffic",
+   "row_index": 115332,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 162,
+   "segment": "Normal traffic",
+   "row_index": 81165,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 163,
+   "segment": "Normal traffic",
+   "row_index": 126665,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 164,
+   "segment": "Normal traffic",
+   "row_index": 83499,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 165,
+   "segment": "Normal traffic",
+   "row_index": 101442,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 166,
+   "segment": "Normal traffic",
+   "row_index": 96896,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 167,
+   "segment": "Normal traffic",
+   "row_index": 111187,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 168,
+   "segment": "Normal traffic",
+   "row_index": 99353,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 169,
+   "segment": "Normal traffic",
+   "row_index": 111888,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 170,
+   "segment": "Normal traffic",
+   "row_index": 87969,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 171,
+   "segment": "DoS",
+   "row_index": 42386,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 172,
+   "segment": "DoS",
+   "row_index": 47267,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 173,
+   "segment": "DoS",
+   "row_index": 54343,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 174,
+   "segment": "DoS",
+   "row_index": 54765,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 175,
+   "segment": "DoS",
+   "row_index": 45922,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 176,
+   "segment": "DoS",
+   "row_index": 46703,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 177,
+   "segment": "DoS",
+   "row_index": 54387,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 178,
+   "segment": "DoS",
+   "row_index": 57008,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 179,
+   "segment": "DoS",
+   "row_index": 44495,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 180,
+   "segment": "DoS",
+   "row_index": 56212,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 181,
+   "segment": "DoS",
+   "row_index": 53794,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 182,
+   "segment": "DoS",
+   "row_index": 53767,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 183,
+   "segment": "DoS",
+   "row_index": 48979,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 184,
+   "segment": "DoS",
+   "row_index": 53738,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 185,
+   "segment": "DoS",
+   "row_index": 49515,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 186,
+   "segment": "DoS",
+   "row_index": 58709,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 187,
+   "segment": "DoS",
+   "row_index": 43512,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 188,
+   "segment": "DoS",
+   "row_index": 52572,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 189,
+   "segment": "DoS",
+   "row_index": 56127,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 190,
+   "segment": "DoS",
+   "row_index": 43602,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 191,
+   "segment": "DoS",
+   "row_index": 49296,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 192,
+   "segment": "DoS",
+   "row_index": 49496,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 193,
+   "segment": "DoS",
+   "row_index": 46010,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 194,
+   "segment": "DoS",
+   "row_index": 41575,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 195,
+   "segment": "DoS",
+   "row_index": 40641,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 196,
+   "segment": "DoS",
+   "row_index": 59582,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 197,
+   "segment": "DoS",
+   "row_index": 57055,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 198,
+   "segment": "DoS",
+   "row_index": 42650,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 199,
+   "segment": "DoS",
+   "row_index": 57321,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 200,
+   "segment": "DoS",
+   "row_index": 58362,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 201,
+   "segment": "DoS",
+   "row_index": 51219,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 202,
+   "segment": "DoS",
+   "row_index": 51461,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 203,
+   "segment": "DoS",
+   "row_index": 45757,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 204,
+   "segment": "DoS",
+   "row_index": 45504,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 205,
+   "segment": "DoS",
+   "row_index": 44147,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 206,
+   "segment": "DoS",
+   "row_index": 43353,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 207,
+   "segment": "DoS",
+   "row_index": 59134,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 208,
+   "segment": "DoS",
+   "row_index": 41461,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 209,
+   "segment": "DoS",
+   "row_index": 54322,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 210,
+   "segment": "DoS",
+   "row_index": 51340,
+   "type": "dos",
+   "label": 1
+  },
+  {
+   "seq": 211,
+   "segment": "Password attack",
+   "row_index": 148606,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 212,
+   "segment": "Password attack",
+   "row_index": 146845,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 213,
+   "segment": "Password attack",
+   "row_index": 149418,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 214,
+   "segment": "Password attack",
+   "row_index": 142581,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 215,
+   "segment": "Password attack",
+   "row_index": 148271,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 216,
+   "segment": "Password attack",
+   "row_index": 134594,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 217,
+   "segment": "Password attack",
+   "row_index": 136503,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 218,
+   "segment": "Password attack",
+   "row_index": 135100,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 219,
+   "segment": "Password attack",
+   "row_index": 148917,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 220,
+   "segment": "Password attack",
+   "row_index": 136472,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 221,
+   "segment": "Password attack",
+   "row_index": 131464,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 222,
+   "segment": "Password attack",
+   "row_index": 139507,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 223,
+   "segment": "Password attack",
+   "row_index": 141735,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 224,
+   "segment": "Password attack",
+   "row_index": 136311,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 225,
+   "segment": "Password attack",
+   "row_index": 135838,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 226,
+   "segment": "Password attack",
+   "row_index": 136703,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 227,
+   "segment": "Password attack",
+   "row_index": 139637,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 228,
+   "segment": "Password attack",
+   "row_index": 141486,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 229,
+   "segment": "Password attack",
+   "row_index": 138980,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 230,
+   "segment": "Password attack",
+   "row_index": 145016,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 231,
+   "segment": "Password attack",
+   "row_index": 143496,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 232,
+   "segment": "Password attack",
+   "row_index": 139086,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 233,
+   "segment": "Password attack",
+   "row_index": 137303,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 234,
+   "segment": "Password attack",
+   "row_index": 142096,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 235,
+   "segment": "Password attack",
+   "row_index": 133431,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 236,
+   "segment": "Password attack",
+   "row_index": 139399,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 237,
+   "segment": "Password attack",
+   "row_index": 138323,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 238,
+   "segment": "Password attack",
+   "row_index": 140936,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 239,
+   "segment": "Password attack",
+   "row_index": 132975,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 240,
+   "segment": "Password attack",
+   "row_index": 143819,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 241,
+   "segment": "Password attack",
+   "row_index": 133936,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 242,
+   "segment": "Password attack",
+   "row_index": 135152,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 243,
+   "segment": "Password attack",
+   "row_index": 149012,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 244,
+   "segment": "Password attack",
+   "row_index": 135287,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 245,
+   "segment": "Password attack",
+   "row_index": 142820,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 246,
+   "segment": "Password attack",
+   "row_index": 149529,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 247,
+   "segment": "Password attack",
+   "row_index": 145059,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 248,
+   "segment": "Password attack",
+   "row_index": 140277,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 249,
+   "segment": "Password attack",
+   "row_index": 137665,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 250,
+   "segment": "Password attack",
+   "row_index": 133149,
+   "type": "password",
+   "label": 1
+  },
+  {
+   "seq": 251,
+   "segment": "Injection",
+   "row_index": 79805,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 252,
+   "segment": "Injection",
+   "row_index": 70303,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 253,
+   "segment": "Injection",
+   "row_index": 65932,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 254,
+   "segment": "Injection",
+   "row_index": 79718,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 255,
+   "segment": "Injection",
+   "row_index": 64619,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 256,
+   "segment": "Injection",
+   "row_index": 60982,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 257,
+   "segment": "Injection",
+   "row_index": 61227,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 258,
+   "segment": "Injection",
+   "row_index": 69261,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 259,
+   "segment": "Injection",
+   "row_index": 62183,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 260,
+   "segment": "Injection",
+   "row_index": 64604,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 261,
+   "segment": "Injection",
+   "row_index": 68791,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 262,
+   "segment": "Injection",
+   "row_index": 68000,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 263,
+   "segment": "Injection",
+   "row_index": 63234,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 264,
+   "segment": "Injection",
+   "row_index": 74758,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 265,
+   "segment": "Injection",
+   "row_index": 70318,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 266,
+   "segment": "Injection",
+   "row_index": 64449,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 267,
+   "segment": "Injection",
+   "row_index": 64663,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 268,
+   "segment": "Injection",
+   "row_index": 77650,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 269,
+   "segment": "Injection",
+   "row_index": 71156,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 270,
+   "segment": "Injection",
+   "row_index": 60150,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 271,
+   "segment": "Injection",
+   "row_index": 75512,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 272,
+   "segment": "Injection",
+   "row_index": 63992,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 273,
+   "segment": "Injection",
+   "row_index": 79498,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 274,
+   "segment": "Injection",
+   "row_index": 78286,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 275,
+   "segment": "Injection",
+   "row_index": 66631,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 276,
+   "segment": "Injection",
+   "row_index": 72874,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 277,
+   "segment": "Injection",
+   "row_index": 67072,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 278,
+   "segment": "Injection",
+   "row_index": 78652,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 279,
+   "segment": "Injection",
+   "row_index": 77136,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 280,
+   "segment": "Injection",
+   "row_index": 72412,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 281,
+   "segment": "Injection",
+   "row_index": 70113,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 282,
+   "segment": "Injection",
+   "row_index": 76169,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 283,
+   "segment": "Injection",
+   "row_index": 61496,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 284,
+   "segment": "Injection",
+   "row_index": 62334,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 285,
+   "segment": "Injection",
+   "row_index": 60831,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 286,
+   "segment": "Injection",
+   "row_index": 76661,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 287,
+   "segment": "Injection",
+   "row_index": 68732,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 288,
+   "segment": "Injection",
+   "row_index": 75672,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 289,
+   "segment": "Injection",
+   "row_index": 66282,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 290,
+   "segment": "Injection",
+   "row_index": 60551,
+   "type": "injection",
+   "label": 1
+  },
+  {
+   "seq": 291,
+   "segment": "XSS",
+   "row_index": 208429,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 292,
+   "segment": "XSS",
+   "row_index": 197742,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 293,
+   "segment": "XSS",
+   "row_index": 205850,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 294,
+   "segment": "XSS",
+   "row_index": 200891,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 295,
+   "segment": "XSS",
+   "row_index": 192288,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 296,
+   "segment": "XSS",
+   "row_index": 191225,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 297,
+   "segment": "XSS",
+   "row_index": 206507,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 298,
+   "segment": "XSS",
+   "row_index": 197162,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 299,
+   "segment": "XSS",
+   "row_index": 201709,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 300,
+   "segment": "XSS",
+   "row_index": 197559,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 301,
+   "segment": "XSS",
+   "row_index": 199385,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 302,
+   "segment": "XSS",
+   "row_index": 198092,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 303,
+   "segment": "XSS",
+   "row_index": 196093,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 304,
+   "segment": "XSS",
+   "row_index": 200978,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 305,
+   "segment": "XSS",
+   "row_index": 201241,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 306,
+   "segment": "XSS",
+   "row_index": 200514,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 307,
+   "segment": "XSS",
+   "row_index": 207143,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 308,
+   "segment": "XSS",
+   "row_index": 200530,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 309,
+   "segment": "XSS",
+   "row_index": 205884,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 310,
+   "segment": "XSS",
+   "row_index": 197535,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 311,
+   "segment": "XSS",
+   "row_index": 194823,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 312,
+   "segment": "XSS",
+   "row_index": 197429,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 313,
+   "segment": "XSS",
+   "row_index": 201468,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 314,
+   "segment": "XSS",
+   "row_index": 193278,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 315,
+   "segment": "XSS",
+   "row_index": 194003,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 316,
+   "segment": "XSS",
+   "row_index": 195545,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 317,
+   "segment": "XSS",
+   "row_index": 195872,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 318,
+   "segment": "XSS",
+   "row_index": 196720,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 319,
+   "segment": "XSS",
+   "row_index": 209670,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 320,
+   "segment": "XSS",
+   "row_index": 202718,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 321,
+   "segment": "XSS",
+   "row_index": 205197,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 322,
+   "segment": "XSS",
+   "row_index": 205090,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 323,
+   "segment": "XSS",
+   "row_index": 209218,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 324,
+   "segment": "XSS",
+   "row_index": 196595,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 325,
+   "segment": "XSS",
+   "row_index": 210672,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 326,
+   "segment": "XSS",
+   "row_index": 205955,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 327,
+   "segment": "XSS",
+   "row_index": 205670,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 328,
+   "segment": "XSS",
+   "row_index": 199647,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 329,
+   "segment": "XSS",
+   "row_index": 191866,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 330,
+   "segment": "XSS",
+   "row_index": 193564,
+   "type": "xss",
+   "label": 1
+  },
+  {
+   "seq": 331,
+   "segment": "Backdoor",
+   "row_index": 9295,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 332,
+   "segment": "Backdoor",
+   "row_index": 3377,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 333,
+   "segment": "Backdoor",
+   "row_index": 18003,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 334,
+   "segment": "Backdoor",
+   "row_index": 16906,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 335,
+   "segment": "Backdoor",
+   "row_index": 11069,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 336,
+   "segment": "Backdoor",
+   "row_index": 16895,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 337,
+   "segment": "Backdoor",
+   "row_index": 7386,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 338,
+   "segment": "Backdoor",
+   "row_index": 6280,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 339,
+   "segment": "Backdoor",
+   "row_index": 7888,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 340,
+   "segment": "Backdoor",
+   "row_index": 16298,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 341,
+   "segment": "Backdoor",
+   "row_index": 6299,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 342,
+   "segment": "Backdoor",
+   "row_index": 8042,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 343,
+   "segment": "Backdoor",
+   "row_index": 16528,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 344,
+   "segment": "Backdoor",
+   "row_index": 8115,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 345,
+   "segment": "Backdoor",
+   "row_index": 14430,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 346,
+   "segment": "Backdoor",
+   "row_index": 6202,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 347,
+   "segment": "Backdoor",
+   "row_index": 19205,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 348,
+   "segment": "Backdoor",
+   "row_index": 16538,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 349,
+   "segment": "Backdoor",
+   "row_index": 16001,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 350,
+   "segment": "Backdoor",
+   "row_index": 13631,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 351,
+   "segment": "Backdoor",
+   "row_index": 17618,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 352,
+   "segment": "Backdoor",
+   "row_index": 18727,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 353,
+   "segment": "Backdoor",
+   "row_index": 14197,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 354,
+   "segment": "Backdoor",
+   "row_index": 17836,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 355,
+   "segment": "Backdoor",
+   "row_index": 10042,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 356,
+   "segment": "Backdoor",
+   "row_index": 7831,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 357,
+   "segment": "Backdoor",
+   "row_index": 9464,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 358,
+   "segment": "Backdoor",
+   "row_index": 19546,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 359,
+   "segment": "Backdoor",
+   "row_index": 18810,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 360,
+   "segment": "Backdoor",
+   "row_index": 7978,
+   "type": "backdoor",
+   "label": 1
+  },
+  {
+   "seq": 361,
+   "segment": "Ransomware",
+   "row_index": 161342,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 362,
+   "segment": "Ransomware",
+   "row_index": 167743,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 363,
+   "segment": "Ransomware",
+   "row_index": 157311,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 364,
+   "segment": "Ransomware",
+   "row_index": 166565,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 365,
+   "segment": "Ransomware",
+   "row_index": 152919,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 366,
+   "segment": "Ransomware",
+   "row_index": 164198,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 367,
+   "segment": "Ransomware",
+   "row_index": 156765,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 368,
+   "segment": "Ransomware",
+   "row_index": 169859,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 369,
+   "segment": "Ransomware",
+   "row_index": 163683,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 370,
+   "segment": "Ransomware",
+   "row_index": 164242,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 371,
+   "segment": "Ransomware",
+   "row_index": 158653,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 372,
+   "segment": "Ransomware",
+   "row_index": 157300,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 373,
+   "segment": "Ransomware",
+   "row_index": 159706,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 374,
+   "segment": "Ransomware",
+   "row_index": 158874,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 375,
+   "segment": "Ransomware",
+   "row_index": 154390,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 376,
+   "segment": "Ransomware",
+   "row_index": 168502,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 377,
+   "segment": "Ransomware",
+   "row_index": 157885,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 378,
+   "segment": "Ransomware",
+   "row_index": 166673,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 379,
+   "segment": "Ransomware",
+   "row_index": 160380,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 380,
+   "segment": "Ransomware",
+   "row_index": 160329,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 381,
+   "segment": "Ransomware",
+   "row_index": 162463,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 382,
+   "segment": "Ransomware",
+   "row_index": 170916,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 383,
+   "segment": "Ransomware",
+   "row_index": 157845,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 384,
+   "segment": "Ransomware",
+   "row_index": 168675,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 385,
+   "segment": "Ransomware",
+   "row_index": 155293,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 386,
+   "segment": "Ransomware",
+   "row_index": 162718,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 387,
+   "segment": "Ransomware",
+   "row_index": 157171,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 388,
+   "segment": "Ransomware",
+   "row_index": 156889,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 389,
+   "segment": "Ransomware",
+   "row_index": 162120,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 390,
+   "segment": "Ransomware",
+   "row_index": 156031,
+   "type": "ransomware",
+   "label": 1
+  },
+  {
+   "seq": 391,
+   "segment": "Man-in-the-middle",
+   "row_index": 80393,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 392,
+   "segment": "Man-in-the-middle",
+   "row_index": 80937,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 393,
+   "segment": "Man-in-the-middle",
+   "row_index": 80449,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 394,
+   "segment": "Man-in-the-middle",
+   "row_index": 80380,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 395,
+   "segment": "Man-in-the-middle",
+   "row_index": 80593,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 396,
+   "segment": "Man-in-the-middle",
+   "row_index": 80253,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 397,
+   "segment": "Man-in-the-middle",
+   "row_index": 80159,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 398,
+   "segment": "Man-in-the-middle",
+   "row_index": 80951,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 399,
+   "segment": "Man-in-the-middle",
+   "row_index": 80312,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 400,
+   "segment": "Man-in-the-middle",
+   "row_index": 80778,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 401,
+   "segment": "Man-in-the-middle",
+   "row_index": 80612,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 402,
+   "segment": "Man-in-the-middle",
+   "row_index": 80288,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 403,
+   "segment": "Man-in-the-middle",
+   "row_index": 80581,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 404,
+   "segment": "Man-in-the-middle",
+   "row_index": 80606,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 405,
+   "segment": "Man-in-the-middle",
+   "row_index": 80067,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 406,
+   "segment": "Man-in-the-middle",
+   "row_index": 80657,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 407,
+   "segment": "Man-in-the-middle",
+   "row_index": 80260,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 408,
+   "segment": "Man-in-the-middle",
+   "row_index": 80627,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 409,
+   "segment": "Man-in-the-middle",
+   "row_index": 80043,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 410,
+   "segment": "Man-in-the-middle",
+   "row_index": 80542,
+   "type": "mitm",
+   "label": 1
+  },
+  {
+   "seq": 411,
+   "segment": "Normal traffic",
+   "row_index": 82328,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 412,
+   "segment": "Normal traffic",
+   "row_index": 97857,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 413,
+   "segment": "Normal traffic",
+   "row_index": 84835,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 414,
+   "segment": "Normal traffic",
+   "row_index": 126372,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 415,
+   "segment": "Normal traffic",
+   "row_index": 126819,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 416,
+   "segment": "Normal traffic",
+   "row_index": 127436,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 417,
+   "segment": "Normal traffic",
+   "row_index": 99158,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 418,
+   "segment": "Normal traffic",
+   "row_index": 109325,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 419,
+   "segment": "Normal traffic",
+   "row_index": 105111,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 420,
+   "segment": "Normal traffic",
+   "row_index": 109707,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 421,
+   "segment": "Normal traffic",
+   "row_index": 95556,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 422,
+   "segment": "Normal traffic",
+   "row_index": 113114,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 423,
+   "segment": "Normal traffic",
+   "row_index": 100678,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 424,
+   "segment": "Normal traffic",
+   "row_index": 99695,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 425,
+   "segment": "Normal traffic",
+   "row_index": 124170,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 426,
+   "segment": "Normal traffic",
+   "row_index": 126944,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 427,
+   "segment": "Normal traffic",
+   "row_index": 84064,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 428,
+   "segment": "Normal traffic",
+   "row_index": 109986,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 429,
+   "segment": "Normal traffic",
+   "row_index": 126141,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 430,
+   "segment": "Normal traffic",
+   "row_index": 95354,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 431,
+   "segment": "Normal traffic",
+   "row_index": 118968,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 432,
+   "segment": "Normal traffic",
+   "row_index": 111599,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 433,
+   "segment": "Normal traffic",
+   "row_index": 89952,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 434,
+   "segment": "Normal traffic",
+   "row_index": 128870,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 435,
+   "segment": "Normal traffic",
+   "row_index": 87382,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 436,
+   "segment": "Normal traffic",
+   "row_index": 122419,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 437,
+   "segment": "Normal traffic",
+   "row_index": 124430,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 438,
+   "segment": "Normal traffic",
+   "row_index": 103044,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 439,
+   "segment": "Normal traffic",
+   "row_index": 98877,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 440,
+   "segment": "Normal traffic",
+   "row_index": 121165,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 441,
+   "segment": "Normal traffic",
+   "row_index": 116904,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 442,
+   "segment": "Normal traffic",
+   "row_index": 100695,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 443,
+   "segment": "Normal traffic",
+   "row_index": 99684,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 444,
+   "segment": "Normal traffic",
+   "row_index": 117835,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 445,
+   "segment": "Normal traffic",
+   "row_index": 92727,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 446,
+   "segment": "Normal traffic",
+   "row_index": 83793,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 447,
+   "segment": "Normal traffic",
+   "row_index": 86218,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 448,
+   "segment": "Normal traffic",
+   "row_index": 114550,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 449,
+   "segment": "Normal traffic",
+   "row_index": 91770,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 450,
+   "segment": "Normal traffic",
+   "row_index": 96738,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 451,
+   "segment": "Normal traffic",
+   "row_index": 115364,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 452,
+   "segment": "Normal traffic",
+   "row_index": 125446,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 453,
+   "segment": "Normal traffic",
+   "row_index": 83815,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 454,
+   "segment": "Normal traffic",
+   "row_index": 117022,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 455,
+   "segment": "Normal traffic",
+   "row_index": 113885,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 456,
+   "segment": "Normal traffic",
+   "row_index": 93011,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 457,
+   "segment": "Normal traffic",
+   "row_index": 103740,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 458,
+   "segment": "Normal traffic",
+   "row_index": 85187,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 459,
+   "segment": "Normal traffic",
+   "row_index": 81377,
+   "type": "normal",
+   "label": 0
+  },
+  {
+   "seq": 460,
+   "segment": "Normal traffic",
+   "row_index": 97535,
+   "type": "normal",
+   "label": 0
+  }
+ ]
+}

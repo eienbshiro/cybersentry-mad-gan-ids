@@ -1,0 +1,245 @@
+{
+ "model": "original",
+ "threshold": -0.12579065383829247,
+ "intensity": "Medium",
+ "duration_s": 240.0,
+ "interface": "Loopback Pseudo-Interface 1",
+ "dashboard_during_run": {
+  "pipeline_status": "Pipeline v2 | model: original | packets captured 3,277, processed 3,277, dropped 0 | flows active 31, scored 812 (anomalous 707 / normal 105) | alerts 5\nInference 55 ms/flow | decision latency avg 4.7 s (max 11.2 s, includes flow idle timeout) | queues: packets 0, flows 0",
+  "realtime_alert": "LATEST ALERT #5: Repeated anomalous flows 127.0.0.66 -> 127.0.0.1 at 2026-11-20 11:10:05 (DR-Score 0.40, 30 anomalous flows)",
+  "active_alert": "5 CONFIRMED ALERTS\n(709 anomalous flow decisions)",
+  "packet_queue_depth": 0,
+  "flow_queue_depth": 0
+ },
+ "simulator": {
+  "status": "completed",
+  "flows_recorded": 1183,
+  "stats": {
+   "connection_attempts": 468,
+   "successful_connections": 290,
+   "failed_connections": 178,
+   "refused_connections": 0,
+   "timeouts": 178,
+   "requests": 529,
+   "datagrams_sent": 715,
+   "datagrams_received": 241,
+   "bytes_sent": 59999,
+   "bytes_received": 13124667,
+   "icmp_echoes": 0
+  },
+  "events": 6
+ },
+ "cybersentry_metrics": {
+  "packets_captured": 6604,
+  "packets_processed": 6604,
+  "packets_dropped_queue_full": 0,
+  "flows_submitted": 1424,
+  "flows_dropped_queue_full": 0,
+  "flows_scored": 1424,
+  "flows_rejected_error": 0,
+  "anomalous_decisions": 1192,
+  "normal_decisions": 232,
+  "alerts_confirmed": 7,
+  "alert_updates_pattern_changed": 5,
+  "duplicate_alerts_suppressed": 1161,
+  "inference_per_flow_s": {
+   "n": 1424,
+   "mean": 0.0646,
+   "max": 0.3982
+  },
+  "flow_queue_wait_s": {
+   "n": 1424,
+   "mean": 0.2016,
+   "max": 0.4638
+  },
+  "decision_latency_s": {
+   "n": 1424,
+   "mean": 5.7952,
+   "max": 11.1858
+  },
+  "packet_queue_wait_s": {
+   "n": 6604,
+   "mean": 0.0006,
+   "max": 0.1872
+  },
+  "packet_queue_depth": 0,
+  "flow_queue_depth": 0,
+  "store_rows_written": 1424,
+  "data_store_rows_retained": 100,
+  "flow_log_rows": 1424,
+  "tracker": {
+   "packets": 6604,
+   "flows_created": 1422,
+   "finished_rst": 426,
+   "finished_fin": 276,
+   "finished_idle": 718,
+   "finished_active_timeout": 2,
+   "finished_reused": 0,
+   "finished_flush": 2,
+   "evicted_table_full": 0
+  }
+ },
+ "flow_decisions": {
+  "simulator_normal": {
+   "ANOMALY": 629,
+   "NORMAL": 232
+  },
+  "simulator_suspicious": {
+   "ANOMALY": 519,
+   "NORMAL": 0
+  },
+  "background_other_programs": {
+   "ANOMALY": 44,
+   "NORMAL": 0
+  },
+  "normal_false_positive_rate": 0.7305,
+  "suspicious_detection_rate": 1.0,
+  "sim_flow_records_seen_by_cybersentry": "1159/1183"
+ },
+ "alerts": [
+  {
+   "id": "1",
+   "name": "High-frequency anomalous connections",
+   "dr_score": 0.323,
+   "flows": "3",
+   "traffic": "normal",
+   "composition": {
+    "normal": 166,
+    "attack-like": 0,
+    "background": 0
+   }
+  },
+  {
+   "id": "2",
+   "name": "Repeated unanswered connection attempts",
+   "dr_score": 0.335,
+   "flows": "3",
+   "traffic": "normal",
+   "composition": {
+    "normal": 461,
+    "attack-like": 0,
+    "background": 0
+   }
+  },
+  {
+   "id": "3",
+   "name": "Repeated refused connections",
+   "dr_score": 0.36,
+   "flows": "3",
+   "traffic": "attack-like",
+   "composition": {
+    "normal": 0,
+    "attack-like": 343,
+    "background": 0
+   }
+  },
+  {
+   "id": "6",
+   "name": "Repeated refused connections",
+   "dr_score": 0.45,
+   "flows": "3",
+   "traffic": "background",
+   "composition": {
+    "normal": 0,
+    "attack-like": 0,
+    "background": 34
+   }
+  },
+  {
+   "id": "5",
+   "name": "Repeated anomalous flows",
+   "dr_score": 0.397,
+   "flows": "3",
+   "traffic": "attack-like",
+   "composition": {
+    "normal": 0,
+    "attack-like": 119,
+    "background": 0
+   }
+  },
+  {
+   "id": "13",
+   "name": "Repeated refused connections",
+   "dr_score": 0.366,
+   "flows": "3",
+   "traffic": "attack-like",
+   "composition": {
+    "normal": 0,
+    "attack-like": 56,
+    "background": 0
+   }
+  },
+  {
+   "id": "12",
+   "name": "Repeated anomalous flows",
+   "dr_score": 0.365,
+   "flows": "3",
+   "traffic": "normal",
+   "composition": {
+    "normal": 2,
+    "attack-like": 0,
+    "background": 1
+   }
+  }
+ ],
+ "alerts_summary": {
+  "confirmed": 7,
+  "on_suspicious_traffic": 3,
+  "false_alerts_on_simulator_normal": 3,
+  "false_alerts_on_background": 1
+ },
+ "suspicious_events": [
+  {
+   "profile": "tcp_port_scan",
+   "ton_type": "scanning",
+   "sim_flows": 100,
+   "flows_scored_by_cybersentry": 187,
+   "anomalous": 187,
+   "alerted": true
+  },
+  {
+   "profile": "dos_refused_flood",
+   "ton_type": "dos",
+   "sim_flows": 60,
+   "flows_scored_by_cybersentry": 158,
+   "anomalous": 158,
+   "alerted": true
+  },
+  {
+   "profile": "password_guessing",
+   "ton_type": "password",
+   "sim_flows": 30,
+   "flows_scored_by_cybersentry": 29,
+   "anomalous": 29,
+   "alerted": true
+  },
+  {
+   "profile": "http_request_flood",
+   "ton_type": "ddos",
+   "sim_flows": 60,
+   "flows_scored_by_cybersentry": 59,
+   "anomalous": 59,
+   "alerted": true
+  },
+  {
+   "profile": "backdoor_callback",
+   "ton_type": "backdoor",
+   "sim_flows": 20,
+   "flows_scored_by_cybersentry": 56,
+   "anomalous": 56,
+   "alerted": true
+  },
+  {
+   "profile": "injection_pattern",
+   "ton_type": "injection",
+   "sim_flows": 30,
+   "flows_scored_by_cybersentry": 30,
+   "anomalous": 30,
+   "alerted": true
+  }
+ ],
+ "missed_events": [],
+ "flow_log": "System Code\\data\\live_logs\\live_flows_20261120_110833.csv",
+ "alert_log": "System Code\\data\\live_logs\\live_alerts_20261120_110837.csv",
+ "simulator_log": "Live_simulation\\logs\\20261120_110831_mixed_medium.json"
+}
