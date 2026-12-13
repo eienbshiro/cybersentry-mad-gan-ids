@@ -1,10 +1,12 @@
-# CyberSentry
+<p align="center"><img src="banner.svg" alt="CyberSentry" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-3.13-164979?style=flat-square&logo=python&logoColor=00FFC8&labelColor=0a192f" alt="Python 3.13"> <img src="https://img.shields.io/badge/TensorFlow-Keras-164979?style=flat-square&logo=tensorflow&logoColor=00FFC8&labelColor=0a192f" alt="TensorFlow Keras"> <img src="https://img.shields.io/badge/Platform-Windows_10_%2F_11-164979?style=flat-square&logo=windows&logoColor=00FFC8&labelColor=0a192f" alt="Platform Windows 10 / 11"> <img src="https://img.shields.io/badge/ROC_AUC-0.979-164979?style=flat-square&logoColor=00FFC8&labelColor=0a192f" alt="ROC AUC 0.979"> <img src="https://img.shields.io/badge/Thesis-BS_Computer_Science-164979?style=flat-square&logoColor=00FFC8&labelColor=0a192f" alt="Thesis BS Computer Science"></p>
 
 An anomaly-based network intrusion detection system for a single Windows computer. It captures traffic on a chosen network interface, groups the packets into connections, and uses a MAD-GAN model trained on the TON_IoT dataset to flag connections that do not look like normal traffic.
 
 Undergraduate thesis of **Mikko Erron C. Briones**, **David Nicholson J. Bungubung**, **Althea Louise B. Ocomen** and **Donn Ronniel G. Salapong**, submitted in November 2026 for the degree of Bachelor of Science in Computer Science at San Beda University. **Thesis adviser:** Asst. Prof. Jennifer T. Carpio, DIT
 
-📄 **Full manuscript:** [`Manuscript/CYBERSENTRY_MANUSCRIPT.pdf`](Manuscript/CYBERSENTRY_MANUSCRIPT.pdf)
+**Full manuscript:** [`Manuscript/CYBERSENTRY_MANUSCRIPT.pdf`](Manuscript/CYBERSENTRY_MANUSCRIPT.pdf)
 
 ![Dashboard](screenshots/dashboard.png)
 
@@ -24,13 +26,13 @@ Undergraduate thesis of **Mikko Erron C. Briones**, **David Nicholson J. Bungubu
 - Local Administrator and Standard User accounts, with salted PBKDF2-SHA256 password hashes, account creation, recovery codes and login lockout
 - Optional Detection Environment (`Live_simulation/`) that sends bounded test traffic to this PC only (127.0.0.1)
 
+**Urgency levels:** <img src="https://img.shields.io/badge/Critical-FF4D4D?style=flat-square&labelColor=0a192f" alt="Critical"> <img src="https://img.shields.io/badge/High-FF9D00?style=flat-square&labelColor=0a192f" alt="High"> <img src="https://img.shields.io/badge/Medium-FFD21F?style=flat-square&labelColor=0a192f" alt="Medium"> <img src="https://img.shields.io/badge/Low-43C2FF?style=flat-square&labelColor=0a192f" alt="Low">
+
 ## Results
 
 Offline evaluation on the labelled TON_IoT test split (154,939 records: 10,000 normal, 144,939 attack):
 
-| Accuracy | Precision | Recall | F1-score | ROC AUC | False positive rate |
-|---|---|---|---|---|---|
-| 96.18% | 99.61% | 96.30% | 97.93% | 0.979 | 5.45% |
+<img src="results.svg" alt="Accuracy 96.18%, precision 99.61%, recall 96.30%, F1-score 97.93%, ROC AUC 0.979, false positive rate 5.45%" width="100%">
 
 - Confusion matrix: TN 9,455, FP 545, FN 5,366, TP 139,573 (`System Code/data/evaluation/ton_iot_evaluation.json`)
 - The labelled replay (460 records) gives TN 135, FP 5, FN 19, TP 301.
